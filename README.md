@@ -107,66 +107,101 @@ Each role sees a different app. Names, usernames, employers and CV content are r
 
 ### Candidate
 
-<table>
-  <tr>
-    <td><a href=".github/assets/screenshots/user/01-resumes.jpg"><img src=".github/assets/screenshots/user/01-resumes.jpg" alt="Resumes" width="400" /></a><br />Resumes</td>
-    <td><a href=".github/assets/screenshots/user/11-resume-editor.jpg"><img src=".github/assets/screenshots/user/11-resume-editor.jpg" alt="Resume editor" width="400" /></a><br />Resume editor</td>
-  </tr>
-  <tr>
-    <td><a href=".github/assets/screenshots/user/03-verification.jpg"><img src=".github/assets/screenshots/user/03-verification.jpg" alt="Verification" width="400" /></a><br />Verification</td>
-    <td><a href=".github/assets/screenshots/user/05-privacy.jpg"><img src=".github/assets/screenshots/user/05-privacy.jpg" alt="Privacy" width="400" /></a><br />Privacy</td>
-  </tr>
-  <tr>
-    <td><a href=".github/assets/screenshots/user/02-job-search.jpg"><img src=".github/assets/screenshots/user/02-job-search.jpg" alt="Job search" width="400" /></a><br />Job search</td>
-    <td><a href=".github/assets/screenshots/user/06-work-authorization.jpg"><img src=".github/assets/screenshots/user/06-work-authorization.jpg" alt="Work authorization" width="400" /></a><br />Work authorization</td>
-  </tr>
-  <tr>
-    <td><a href=".github/assets/screenshots/user/04-contact-requests.jpg"><img src=".github/assets/screenshots/user/04-contact-requests.jpg" alt="Contact requests" width="400" /></a><br />Contact requests</td>
-    <td><a href=".github/assets/screenshots/user/07-profile.jpg"><img src=".github/assets/screenshots/user/07-profile.jpg" alt="Profile" width="400" /></a><br />Profile</td>
-  </tr>
-  <tr>
-    <td><a href=".github/assets/screenshots/user/08-preferences.jpg"><img src=".github/assets/screenshots/user/08-preferences.jpg" alt="Preferences" width="400" /></a><br />Preferences</td>
-    <td><a href=".github/assets/screenshots/user/09-authentication.jpg"><img src=".github/assets/screenshots/user/09-authentication.jpg" alt="Authentication" width="400" /></a><br />Authentication</td>
-  </tr>
-</table>
+**Resumes**
+
+[![Resumes](.github/assets/screenshots/user/01-resumes.png)](.github/assets/screenshots/user/01-resumes.png)
+
+**Resume editor**
+
+[![Resume editor](.github/assets/screenshots/user/11-resume-editor.png)](.github/assets/screenshots/user/11-resume-editor.png)
+
+**Verification**
+
+[![Verification](.github/assets/screenshots/user/03-verification.png)](.github/assets/screenshots/user/03-verification.png)
+
+**Privacy**
+
+[![Privacy](.github/assets/screenshots/user/05-privacy.png)](.github/assets/screenshots/user/05-privacy.png)
+
+**Job search**
+
+[![Job search](.github/assets/screenshots/user/02-job-search.png)](.github/assets/screenshots/user/02-job-search.png)
+
+**Work authorization**
+
+[![Work authorization](.github/assets/screenshots/user/06-work-authorization.png)](.github/assets/screenshots/user/06-work-authorization.png)
+
+**Contact requests**
+
+[![Contact requests](.github/assets/screenshots/user/04-contact-requests.png)](.github/assets/screenshots/user/04-contact-requests.png)
+
+**Profile**
+
+[![Profile](.github/assets/screenshots/user/07-profile.png)](.github/assets/screenshots/user/07-profile.png)
+
+**Preferences**
+
+[![Preferences](.github/assets/screenshots/user/08-preferences.png)](.github/assets/screenshots/user/08-preferences.png)
+
+**Authentication**
+
+[![Authentication](.github/assets/screenshots/user/09-authentication.png)](.github/assets/screenshots/user/09-authentication.png)
 
 ### Expert reviewer
 
-<table>
-  <tr>
-    <td><a href=".github/assets/screenshots/reviewer/01-queue.jpg"><img src=".github/assets/screenshots/reviewer/01-queue.jpg" alt="Review queue" width="400" /></a><br />Review queue</td>
-    <td><a href=".github/assets/screenshots/reviewer/02-my-cases.jpg"><img src=".github/assets/screenshots/reviewer/02-my-cases.jpg" alt="My cases" width="400" /></a><br />My cases</td>
-  </tr>
-  <tr>
-    <td><a href=".github/assets/screenshots/reviewer/03-history.jpg"><img src=".github/assets/screenshots/reviewer/03-history.jpg" alt="Review history" width="400" /></a><br />Review history</td>
-    <td><a href=".github/assets/screenshots/reviewer/04-profile.jpg"><img src=".github/assets/screenshots/reviewer/04-profile.jpg" alt="Reviewer profile" width="400" /></a><br />Profile</td>
-  </tr>
-</table>
+**Review queue**
+
+[![Review queue](.github/assets/screenshots/reviewer/01-queue.png)](.github/assets/screenshots/reviewer/01-queue.png)
+
+**My cases**
+
+[![My cases](.github/assets/screenshots/reviewer/02-my-cases.png)](.github/assets/screenshots/reviewer/02-my-cases.png)
+
+**Review history**
+
+[![Review history](.github/assets/screenshots/reviewer/03-history.png)](.github/assets/screenshots/reviewer/03-history.png)
+
+**Profile**
+
+[![Reviewer profile](.github/assets/screenshots/reviewer/04-profile.png)](.github/assets/screenshots/reviewer/04-profile.png)
 
 ### Skill Verdict admin
 
-<table>
-  <tr>
-    <td><a href=".github/assets/screenshots/admin/01-experience-queue.jpg"><img src=".github/assets/screenshots/admin/01-experience-queue.jpg" alt="Experience queue" width="400" /></a><br />Experience queue</td>
-    <td><a href=".github/assets/screenshots/admin/02-pending-verdicts.jpg"><img src=".github/assets/screenshots/admin/02-pending-verdicts.jpg" alt="Pending verdicts" width="400" /></a><br />Pending verdicts</td>
-  </tr>
-  <tr>
-    <td><a href=".github/assets/screenshots/admin/03-identity-queue.jpg"><img src=".github/assets/screenshots/admin/03-identity-queue.jpg" alt="Identity queue" width="400" /></a><br />Identity queue</td>
-    <td><a href=".github/assets/screenshots/admin/04-users.jpg"><img src=".github/assets/screenshots/admin/04-users.jpg" alt="Users" width="400" /></a><br />Users</td>
-  </tr>
-  <tr>
-    <td><a href=".github/assets/screenshots/admin/05-reviewers.jpg"><img src=".github/assets/screenshots/admin/05-reviewers.jpg" alt="Reviewers" width="400" /></a><br />Reviewers</td>
-    <td><a href=".github/assets/screenshots/admin/06-global-ai.jpg"><img src=".github/assets/screenshots/admin/06-global-ai.jpg" alt="Global AI" width="400" /></a><br />Global AI</td>
-  </tr>
-  <tr>
-    <td><a href=".github/assets/screenshots/admin/07-job-search-api.jpg"><img src=".github/assets/screenshots/admin/07-job-search-api.jpg" alt="Job search API" width="400" /></a><br />Job search API</td>
-    <td><a href=".github/assets/screenshots/admin/08-api-keys.jpg"><img src=".github/assets/screenshots/admin/08-api-keys.jpg" alt="API keys" width="400" /></a><br />API keys</td>
-  </tr>
-  <tr>
-    <td><a href=".github/assets/screenshots/admin/09-profile.jpg"><img src=".github/assets/screenshots/admin/09-profile.jpg" alt="Admin profile" width="400" /></a><br />Profile</td>
-    <td></td>
-  </tr>
-</table>
+**Experience queue**
+
+[![Experience queue](.github/assets/screenshots/admin/01-experience-queue.png)](.github/assets/screenshots/admin/01-experience-queue.png)
+
+**Pending verdicts**
+
+[![Pending verdicts](.github/assets/screenshots/admin/02-pending-verdicts.png)](.github/assets/screenshots/admin/02-pending-verdicts.png)
+
+**Identity queue**
+
+[![Identity queue](.github/assets/screenshots/admin/03-identity-queue.png)](.github/assets/screenshots/admin/03-identity-queue.png)
+
+**Users**
+
+[![Users](.github/assets/screenshots/admin/04-users.png)](.github/assets/screenshots/admin/04-users.png)
+
+**Reviewers**
+
+[![Reviewers](.github/assets/screenshots/admin/05-reviewers.png)](.github/assets/screenshots/admin/05-reviewers.png)
+
+**Global AI**
+
+[![Global AI](.github/assets/screenshots/admin/06-global-ai.png)](.github/assets/screenshots/admin/06-global-ai.png)
+
+**Job search API**
+
+[![Job search API](.github/assets/screenshots/admin/07-job-search-api.png)](.github/assets/screenshots/admin/07-job-search-api.png)
+
+**API keys**
+
+[![API keys](.github/assets/screenshots/admin/08-api-keys.png)](.github/assets/screenshots/admin/08-api-keys.png)
+
+**Profile**
+
+[![Admin profile](.github/assets/screenshots/admin/09-profile.png)](.github/assets/screenshots/admin/09-profile.png)
 
 ## Layouts
 
