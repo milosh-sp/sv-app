@@ -97,8 +97,8 @@ msgid "+{0} more uploaded"
 msgstr "+{0} more uploaded"
 
 #: src/routes/_home/-sections/hero.tsx
-msgid "<0>Your skills, finally,</0><1>Proven. Not just claimed.</1>"
-msgstr "<0>የእርስዎ ችሎታ፣ በመጨረሻ፣</0><1>ተረጋግጧል። የይገባኛል ጥያቄ ብቻ አይደለም።</1>"
+msgid "<0>Your CV, upgraded to CV2.0</0><1>Prove it once. Let companies come to you.</1>"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "1 month"
@@ -141,6 +141,10 @@ msgstr "ወደ አሁን የምትጠቀሙበት ኢሜል አድራሻዎ የ�
 msgid "A link to your resume has been copied to clipboard."
 msgstr "የየታሪክዎ አገናኝ ወደ ቅንጥብ ሰሌዳ ተገልብጧል።"
 
+#: src/routes/_home/-sections/footer.tsx
+msgid "A live CV2.0 with skills checked by senior engineers, so the right companies can find you."
+msgstr ""
+
 #: src/routes/auth/verify-email.tsx
 msgid "A new verification link has been sent to your email address."
 msgstr "አዲስ የማረጋገጫ አገናኝ ወደ ኢሜል አድራሻዎ ተልኳል።"
@@ -148,10 +152,6 @@ msgstr "አዲስ የማረጋገጫ አገናኝ ወደ ኢሜል አድራሻ�
 #: src/routes/dashboard/settings/profile.tsx
 msgid "A new verification link has been sent to your email address. Please check your inbox to verify your account."
 msgstr "አዲስ የማረጋገጫ አገናኝ ወደ ኢሜል አድራሻዎ ተልኳል። መለያዎን ለማረጋገጥ ኢንቦክስዎን ያረጋግጡ።"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "A profile that reflects what you can actually do — verified by people who know what they're looking at, and built to travel with you wherever you go."
-msgstr "ምን እንደሚመለከቱ በሚያውቁ ሰዎች የተረጋገጠ እና የትም በሄዱበት ከእርስዎ ጋር አብሮ ለመጓዝ የተሰራ ፕሮፋይል እርስዎ ማድረግ የሚችሉትን የሚያንፀባርቅ ነው።"
 
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 #: src/routes/dashboard/admin/pending-verdicts.tsx
@@ -163,14 +163,19 @@ msgstr "A reason is required to override."
 msgid "A resume with this slug already exists."
 msgstr "ይህን የየታሪክ ማቅረቢያ ያለዚህ ስለተመሳሳይ ስለሆነ ማስመለስ አይቻልም።"
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "A short summary up top, then verified skills down the middle. Good for readers who skim."
+msgstr ""
+
 #: src/routes/_home/-sections/features.tsx
-msgid "A unique QR code and public link make your profile shareable in person, online, and in recruiter searches."
-msgstr "ልዩ የሆነ የQR ኮድ እና ይፋዊ አገናኝ መገለጫዎን በአካል፣ በመስመር ላይ እና በመቅጠሪያ ፍለጋዎች እንዲጋራ ያደርገዋል።"
+msgid "A vetted profile you own. Companies hiring remotely can find you, and you can stop filling in application forms."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "A4"
 msgstr "A4"
 
+#: src/routes/dashboard/contact-requests.tsx
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Accept"
 msgstr ""
@@ -338,10 +343,6 @@ msgstr "Administration"
 msgid "Advanced Filters"
 msgstr "Advanced Filters"
 
-#: src/utils/locale.ts
-msgid "Afrikaans"
-msgstr "አፍሪካንስ"
-
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "AI / ML"
 msgstr "AI / ML"
@@ -364,10 +365,6 @@ msgstr "AI review"
 #: src/dialogs/resume/ai-review.tsx
 msgid "AI review for {0}"
 msgstr "AI review for {0}"
-
-#: src/utils/locale.ts
-msgid "Albanian"
-msgstr "አልባኒኛ"
 
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Alex Smith"
@@ -394,10 +391,6 @@ msgstr "ለሁሉም ይገናኛል"
 msgid "Already have an account? <0/>"
 msgstr "ቀድሞ መለያ አለዎት? <0/>"
 
-#: src/utils/locale.ts
-msgid "Amharic"
-msgstr "አማርኛ"
-
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
 msgid "An error occurred while loading the page."
@@ -411,13 +404,17 @@ msgstr "የየታሪክዎን ማምጣት ላይ ሳለ ያልታወቀ ስህ�
 msgid "Analytical"
 msgstr "ትንተናዊ"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Anonymous, bias-free review"
-msgstr "ስም የለሽ፣ ከአድልዎ ነፃ የሆነ ግምገማ"
-
 #: src/routes/dashboard/job-search/-components/search-filters.tsx
 msgid "Any level"
 msgstr "Any level"
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Any sponsorship"
+msgstr ""
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Any status"
+msgstr ""
 
 #: src/routes/dashboard/job-search/-components/search-filters.tsx
 #: src/routes/dashboard/job-search/-components/search-filters.tsx
@@ -482,10 +479,6 @@ msgstr "Approved experience"
 #: src/routes/dashboard/admin/users.tsx
 msgid "Approved identity"
 msgstr "Approved identity"
-
-#: src/utils/locale.ts
-msgid "Arabic"
-msgstr "ዓረብኛ"
 
 #: src/routes/_home/-sections/templates.tsx
 msgid "Arc"
@@ -607,10 +600,6 @@ msgstr "AWS"
 msgid "AWS Certified Solutions Architect"
 msgstr "AWS Certified Solutions Architect"
 
-#: src/utils/locale.ts
-msgid "Azerbaijani"
-msgstr "አዘርባይጃንኛ"
-
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 #: src/routes/dashboard/admin/pending-verdicts.tsx
@@ -648,8 +637,8 @@ msgid "Basics"
 msgstr "መሰረታዊ"
 
 #: src/routes/_home/-sections/footer.tsx
-msgid "Become a verifier"
-msgstr "አረጋጋጭ ሁን"
+msgid "Become a reviewer"
+msgstr ""
 
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Before submitting verdicts, confirm that you agree to have your name displayed on verified skill badges."
@@ -658,10 +647,6 @@ msgstr ""
 #: src/routes/dashboard/job-search/-components/job-detail.tsx
 msgid "Benefits"
 msgstr "Benefits"
-
-#: src/utils/locale.ts
-msgid "Bengali"
-msgstr "ቤንጋሊኛ"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/typography.tsx
 msgctxt "Body Text (paragraphs, lists, etc.)"
@@ -684,21 +669,13 @@ msgstr "የክልል ወፍራምነት"
 msgid "BSc Software Engineering"
 msgstr "BSc Software Engineering"
 
-#: src/routes/_home/-sections/hero.tsx
-msgid "Build a living profile backed by real evidence. Get your skills endorsed by domain experts in short, practical reviews — and let opportunities come to you."
-msgstr "በእውነተኛ ማስረጃ የተደገፈ ህያው መገለጫ ይገንቡ። ችሎታዎችዎን በጎራ ባለሞያዎች ደግፈው በአጭር ተግባራዊ ግምገማዎች â ያግኙ እና እድሎች ወደ እርስዎ እንዲመጡ ያድርጉ።"
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Build your profile"
-msgstr "መገለጫዎን ይገንቡ"
-
 #: src/components/command-palette/index.tsx
 msgid "Builder Command Palette"
 msgstr "የመገንቢያ ኮማንድ ፓሌት"
 
-#: src/utils/locale.ts
-msgid "Bulgarian"
-msgstr "ቡልጋሪኛ"
+#: src/routes/_home/-sections/hero.tsx
+msgid "Built for remote work"
+msgstr ""
 
 #: src/components/input/rich-input.tsx
 msgid "Bullet List"
@@ -710,8 +687,16 @@ msgid "Call link sent"
 msgstr "Call link sent"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Can I update my profile and re-verify skills later?"
-msgstr "መገለጫዬን ማዘመን እና ችሎታዬን በኋላ ማረጋገጥ እችላለሁ?"
+msgid "Can I add skills later?"
+msgstr ""
+
+#: src/routes/_home/-sections/faq.tsx
+msgid "Can I become a reviewer?"
+msgstr ""
+
+#: src/routes/_home/-sections/faq.tsx
+msgid "Can I use my CV2.0 anywhere?"
+msgstr ""
 
 #: src/dialogs/auth/enable-two-factor.tsx
 #: src/dialogs/resume/sections/award.tsx
@@ -782,10 +767,6 @@ msgstr ""
 msgid "Case accepted. Assessment instructions sent to the applicant."
 msgstr ""
 
-#: src/utils/locale.ts
-msgid "Catalan"
-msgstr "ካታላንኛ"
-
 #: src/routes/dashboard/reviewer/-components/reviewer-context-panels.tsx
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Category"
@@ -829,14 +810,6 @@ msgstr "የይለፍ ቃልዎን ለመደገፍ አገናኝ በኢሜልዎ �
 msgid "Check your inbox"
 msgstr "የገቢ መልዕክትዎን ያረጋግጡ"
 
-#: src/utils/locale.ts
-msgid "Chinese (Simplified)"
-msgstr "ቻይንኛ (ቀለል ያለ)"
-
-#: src/utils/locale.ts
-msgid "Chinese (Traditional)"
-msgstr "ቻይንኛ (ባለባለት)"
-
 #: src/routes/dashboard/verification/index.tsx
 msgid "Choose a verification method:"
 msgstr "Choose a verification method:"
@@ -844,6 +817,10 @@ msgstr "Choose a verification method:"
 #: src/routes/dashboard/verification/index.tsx
 msgid "Choose File"
 msgstr "Choose File"
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Choose what to verify"
+msgstr ""
 
 #: src/components/level/combobox.tsx
 msgid "Circle"
@@ -895,10 +872,6 @@ msgstr "Collapse"
 msgid "Columns"
 msgstr "አምዶች"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Combine verified skills with research-backed personality insights so teams hire for both capability and fit."
-msgstr "ቡድኖች ለሁለቱም ችሎታ እና ብቃት ለመቅጠር የተረጋገጡ ክህሎቶችን በጥናት ከተደገፉ የስብዕና ግንዛቤዎች ጋር ያዋህዱ።"
-
 #: src/components/command-palette/index.tsx
 #: src/components/command-palette/index.tsx
 msgid "Command Palette"
@@ -916,21 +889,20 @@ msgstr "ማህበረሰብ"
 msgid "Compact"
 msgstr "የታመቀ"
 
-#: src/routes/_home/-sections/templates.tsx
-msgid "Compact signal row for endorsements and recency — less chrome, more \"what passed\"."
-msgstr "Compact signal row for endorsements and recency — less chrome, more \"what passed\"."
+#: src/routes/_home/-sections/faq.tsx
+msgid "Companies find you. When your verified skills match a role they're hiring for, they can contact you directly."
+msgstr ""
 
 #: src/dialogs/resume/sections/experience.tsx
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/settings/profile.tsx
 msgid "Company"
 msgstr "ኩባንያ"
 
 #: src/routes/dashboard/contact-requests.tsx
 msgid "Company email shared after you accept"
 msgstr ""
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Complete the assessment"
-msgstr "ግምገማውን ያጠናቅቁ"
 
 #. placeholder {0}: item.reviewedBy.name
 #. placeholder {1}: item.reviewedBy.email
@@ -977,10 +949,6 @@ msgstr "Confirming..."
 #: src/routes/dashboard/settings/authentication/-components/social-provider.tsx
 msgid "Connect"
 msgstr "አገናኝ"
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Connect your professional accounts and portfolio to instantly build a living, evidence-backed profile that showcases real experience."
-msgstr "እውነተኛ ልምድን የሚያሳይ በማስረጃ የተደገፈ ኑሮን በፍጥነት ለመገንባት ሙያዊ መለያዎችዎን እና ፖርትፎሊዮዎን ያገናኙ።"
 
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "Consent"
@@ -1270,20 +1238,12 @@ msgstr "ብጁ ክፍሎች"
 msgid "CV / resume"
 msgstr "CV / resume"
 
-#: src/utils/locale.ts
-msgid "Czech"
-msgstr "ቼክኛ"
-
 #: src/components/command-palette/pages/navigation.tsx
 #: src/components/command-palette/pages/navigation.tsx
 #: src/routes/dashboard/-components/sidebar.tsx
 #: src/routes/dashboard/settings/danger-zone.tsx
 msgid "Danger Zone"
 msgstr "አደገኛ ክልል"
-
-#: src/utils/locale.ts
-msgid "Danish"
-msgstr "ዴኒሽ"
 
 #: src/components/user/dropdown-menu.tsx
 #: src/utils/theme.ts
@@ -1367,6 +1327,10 @@ msgstr "API ቁልፎትን በመሰረዝ ላይ…"
 msgid "Deleting your resume..."
 msgstr "የየታሪክዎን በመሰረዝ ላይ…"
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "Dense"
+msgstr ""
+
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
 #: src/dialogs/resume/sections/education.tsx
@@ -1430,6 +1394,14 @@ msgstr "Display username"
 msgid "Displays the mobile sidebar."
 msgstr "የሞባይል የጎን አሞሌን ያሳያል።"
 
+#: src/routes/_home/-sections/faq.tsx
+msgid "Do companies find me, or do I have to apply?"
+msgstr ""
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Do the work"
+msgstr ""
+
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Docker"
 msgstr "Docker"
@@ -1443,10 +1415,6 @@ msgstr "Document"
 #: src/routes/dashboard/admin/identity.tsx
 msgid "Documents"
 msgstr "Documents"
-
-#: src/routes/_home/-sections/hero.tsx
-msgid "Don't chase. Attract."
-msgstr "አታሳድዱ። ይሳቡ።"
 
 #: src/routes/auth/login.tsx
 msgid "Don't have an account? <0/>"
@@ -1521,10 +1489,6 @@ msgstr "ተመሳሳይ አዲስ የታሪክ ማቅረቢያ ለመፍጠር �
 msgid "Duplicating your resume..."
 msgstr "የየታሪክዎን ቅጂ በመፍጠር ላይ…"
 
-#: src/utils/locale.ts
-msgid "Dutch"
-msgstr "ደች"
-
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "E-commerce Platform"
 msgstr "ኢ-ኮሜርስ መድረክ"
@@ -1552,14 +1516,6 @@ msgstr "e.g. Skilled Worker"
 #: src/routes/dashboard/admin/ai.tsx
 msgid "e.g., gpt-4, claude-3-opus, gemini-pro"
 msgstr "ለምሳሌ gpt-4፣ claude-3-opus፣ gemini-pro"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Earn peer-endorsed badges from domain experts — turn claims into evidence employers can trust at a glance."
-msgstr "ከጎራ ባለሞያዎች በአቻ የጸደቁ ባጆችን ያግኙ â የይገባኛል ጥያቄዎችን ቀጣሪዎች በጨረፍታ ሊያምኑት ወደሚችሉት ማስረጃነት ይለውጡ።"
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Earn your verdict"
-msgstr "ፍርድዎን ያግኙ"
 
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "Edit reviewer profile"
@@ -1622,13 +1578,13 @@ msgstr "የይለፍ ቃል ጥበቃን በመነቃቃት ላይ…"
 msgid "Enabling two-factor authentication..."
 msgstr "ሁለት-ደረጃ ማረጋገጫን በመነቃቃት ላይ…"
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "Endorsements and dates in one compact row, with little decoration."
+msgstr ""
+
 #: src/utils/locale.ts
 msgid "English"
 msgstr "እንግሊዝኛ"
-
-#: src/utils/locale.ts
-msgid "English (United Kingdom)"
-msgstr "እንግሊዝኛ (ዩናይትድ ኪንግደም)"
 
 #: src/routes/dashboard/admin/ai.tsx
 #: src/routes/dashboard/admin/job-search.tsx
@@ -1663,9 +1619,13 @@ msgstr "ሁለት-ደረጃ ማረጋገጫን ስትቆጣጠሩ የሚሆን �
 msgid "Enter your password to disable two-factor authentication. Your account will be less secure without 2FA enabled."
 msgstr "ሁለት-ደረጃ ማረጋገጫን ለማቦዘን የይለፍ ቃልዎን ያስገቡ። 2FA ባቦዘነ ጊዜ መለያዎ ያነሰ ደህንነት ይኖረዋል።"
 
+#: src/routes/dashboard/company/match.tsx
+msgid "EU status"
+msgstr ""
+
 #: src/routes/_home/-sections/features.tsx
-msgid "Every assessment comes with actionable feedback, so you level up even when you're already getting hired."
-msgstr "እያንዳንዱ ግምገማ ሊተገበር ከሚችል ግብረመልስ ጋር ነው የሚመጣው፣ስለዚህ እርስዎ ተቀጥረው በሚቀጥሩበት ጊዜም እንኳ ደረጃውን ከፍ ያደርጋሉ።"
+msgid "Every review comes with notes from the reviewer, whether you pass or not."
+msgstr ""
 
 #: src/routes/dashboard/job-search/-components/use-job-search.ts
 msgid "Exclude {value}"
@@ -1819,6 +1779,10 @@ msgstr "ተወዳጆች"
 msgid "Features"
 msgstr "መለያዎች"
 
+#: src/routes/_home/-sections/features.tsx
+msgid "Feedback you can use"
+msgstr ""
+
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "File must be 5 MB or smaller."
 msgstr ""
@@ -1878,10 +1842,6 @@ msgstr ""
 msgid "Find matches"
 msgstr "ግጥሚያዎችን ያግኙ"
 
-#: src/utils/locale.ts
-msgid "Finnish"
-msgstr "ፊኒሽ"
-
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "First name"
 msgstr ""
@@ -1933,10 +1893,6 @@ msgctxt "Page Format (A4, Letter or Free-Form)"
 msgid "Format"
 msgstr "ቅርጸት"
 
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Four simple steps to turn your claims into evidence. No keyword stuffing, no job-title theatre — just practical assessments reviewed by domain experts."
-msgstr "የይገባኛል ጥያቄዎን ወደ ማስረጃ ለመቀየር አራት ቀላል ደረጃዎች። ምንም ቁልፍ ቃል መሙላት፣ ምንም የስራ ርዕስ ቲያትር የለም â በጎራ ባለሙያዎች የተገመገሙ ተግባራዊ ግምገማዎች።"
-
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Free-Form"
 msgstr "ነፃ ቅርጸት"
@@ -1948,14 +1904,6 @@ msgstr "Freelancer Link"
 #: src/routes/dashboard/verification/index.tsx
 msgid "Freelancer Profile Link"
 msgstr "Freelancer Profile Link"
-
-#: src/utils/locale.ts
-msgid "French"
-msgstr "ፈረንሳይኛ"
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "Frequently Asked Questions"
-msgstr "በተደጋጋሚ የሚጠየቁ ጥያቄዎች"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
 msgid "Full Width"
@@ -1985,9 +1933,29 @@ msgstr "ጀርመንኛ"
 msgid "Get AI feedback on what is strong in this resume and what should be improved."
 msgstr "Get AI feedback on what is strong in this resume and what should be improved."
 
+#: src/routes/_home/-sections/features.tsx
+msgid "Get found instead of applying"
+msgstr ""
+
+#: src/routes/_home/-sections/hero.tsx
+msgid "Get hired"
+msgstr ""
+
+#: src/routes/_home/-sections/features.tsx
+msgid "Get interviewed once"
+msgstr ""
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Get started"
+msgstr ""
+
 #: src/routes/_home/-sections/footer.tsx
 msgid "Get verified"
 msgstr "ያረጋግጡ"
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Get your verdict"
+msgstr ""
 
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Give consent"
@@ -2017,21 +1985,9 @@ msgstr "Google Professional Cloud Architect"
 msgid "Grade"
 msgstr "ውጤት"
 
-#: src/utils/locale.ts
-msgid "Greek"
-msgstr "ግሪክኛ"
-
 #: src/routes/dashboard/resumes/index.tsx
 msgid "Grid"
 msgstr "ግሪድ"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Grouped capabilities with micro-labels — shows breadth without a wall of bullet points."
-msgstr "በጥቃቅን መለያዎች የተቧደኑ ችሎታዎች â ያለ ጥይት ነጥቦች ግድግዳ ስፋትን ያሳያል።"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Growth-focused feedback"
-msgstr "በእድገት ላይ ያተኮረ አስተያየት"
 
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Harvard University"
@@ -2070,10 +2026,6 @@ msgstr "ርዕስ 6"
 msgid "Headline"
 msgstr "ርዕሰ ነጥብ"
 
-#: src/utils/locale.ts
-msgid "Hebrew"
-msgstr "ዕብራስጥ"
-
 #: src/routes/dashboard/settings/preferences.tsx
 msgid "Help translate the app to your language"
 msgstr "መተግበሪያውን ወደ ቋንቋዎ ለመተርጎም ያግዙ"
@@ -2085,10 +2037,6 @@ msgstr "እዚህ የታሪክ ማቅረቢያ ቴምፕሌቶች ለተለያ�
 #: src/dialogs/api-key/create.tsx
 msgid "Here's your new API key"
 msgstr "ይህ አዲሱ የ API ቁልፎት ነው"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Hero statement up top, verified skills as the spine — built for reviewers who scan in seconds."
-msgstr "የጀግና መግለጫ ከፍ ያለ፣ የተረጋገጡ ችሎታዎች እንደ አከርካሪው â የተገነባው በሰከንዶች ውስጥ ለሚቃኙ ገምጋሚዎች።"
 
 #: src/components/level/combobox.tsx
 #: src/dialogs/resume/sections/language.tsx
@@ -2116,10 +2064,6 @@ msgstr "Hide details"
 msgid "Highlight"
 msgstr "አብራጭ"
 
-#: src/utils/locale.ts
-msgid "Hindi"
-msgstr "ሒንዱኛ"
-
 #: src/routes/dashboard/admin/experience-queue.tsx
 #: src/routes/dashboard/admin/identity.tsx
 #: src/routes/dashboard/admin/pending-verdicts.tsx
@@ -2136,18 +2080,14 @@ msgstr "መነሻ"
 msgid "How do I use the API?"
 msgstr "APIን እንዴት እጠቀማለሁ?"
 
-#: src/routes/_home/-sections/faq.tsx
-msgid "How does skill verification work?"
-msgstr "የክህሎት ማረጋገጫ እንዴት ነው የሚሰራው?"
-
 #: src/routes/_home/-sections/footer.tsx
 #: src/routes/_home/-sections/how-it-works.tsx
 msgid "How it works"
 msgstr "እንዴት እንደሚሰራ"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "How long does a verification take?"
-msgstr "ማረጋገጫ ምን ያህል ጊዜ ይወስዳል?"
+msgid "How long does verification take?"
+msgstr ""
 
 #: src/routes/dashboard/verification/index.tsx
 msgid "https://github.com/you/your-solution"
@@ -2156,14 +2096,6 @@ msgstr ""
 #: src/routes/dashboard/verification/index.tsx
 msgid "https://www.upwork.com/freelancers/~..."
 msgstr "https://www.upwork.com/freelancers/~..."
-
-#: src/utils/locale.ts
-msgid "Hungarian"
-msgstr "ሀንጋሪኛ"
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "I am ready to start"
-msgstr "ለመጀመር ዝግጁ ነኝ"
 
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "I consent to sharing my work authorization details with employers for matching."
@@ -2242,10 +2174,6 @@ msgstr "በመጫን ላይ…"
 msgid "Include Keywords"
 msgstr "Include Keywords"
 
-#: src/utils/locale.ts
-msgid "Indonesian"
-msgstr "ኢንዶኔዥኛ"
-
 #: src/components/input/rich-input.tsx
 msgid "Inline Code"
 msgstr "በመስመር ላይ ኮድ"
@@ -2268,8 +2196,8 @@ msgid "Intern"
 msgstr "Intern"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Is the review really unbiased?"
-msgstr "ግምገማው በእርግጥ አድሏዊ ነው?"
+msgid "Is the review fair?"
+msgstr ""
 
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 msgid "Issue"
@@ -2283,17 +2211,9 @@ msgstr "Issue date"
 msgid "Issuer"
 msgstr "አውጪ"
 
-#: src/utils/locale.ts
-msgid "Italian"
-msgstr "ጣሊያንኛ"
-
 #: src/components/input/rich-input.tsx
 msgid "Italic"
 msgstr "ግዕዝ"
-
-#: src/utils/locale.ts
-msgid "Japanese"
-msgstr "ጃፓንኛ"
 
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "JavaScript"
@@ -2321,26 +2241,18 @@ msgstr "Job search has not been configured yet. Contact an administrator to set 
 msgid "Job Search Not Available"
 msgstr "Job Search Not Available"
 
+#: src/routes/_home/-sections/features.tsx
+msgid "Judged on the work"
+msgstr ""
+
 #: src/components/input/rich-input.tsx
 msgid "Justify Align"
 msgstr "ሙሉ ማሰለፊያ"
-
-#: src/utils/locale.ts
-msgid "Kannada"
-msgstr "ካናዳኛ"
 
 #: src/dialogs/resume/sections/interest.tsx
 #: src/dialogs/resume/sections/skill.tsx
 msgid "Keywords"
 msgstr "ቁልፍ ቃላት"
-
-#: src/utils/locale.ts
-msgid "Khmer"
-msgstr "ክህመርኛ"
-
-#: src/utils/locale.ts
-msgid "Korean"
-msgstr "ኮሪያኛ"
 
 #: src/components/input/url-input.tsx
 msgid "Label"
@@ -2404,17 +2316,9 @@ msgstr "መጨረሻ በ{0} ታይቷል"
 msgid "Latest CV / resume"
 msgstr "Latest CV / resume"
 
-#: src/utils/locale.ts
-msgid "Latvian"
-msgstr "ላትቪያንኛ"
-
 #: src/utils/resume/section.tsx
 msgid "Layout"
 msgstr "እቅድ"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Layouts for evidence, not decoration"
-msgstr "የማስዋብ ሳይሆን የማስረጃ አቀማመጥ"
 
 #: src/hooks/use-form-blocker.tsx
 msgid "Leave"
@@ -2482,10 +2386,6 @@ msgstr "ከ{providerName} መለያዎን በመገናኘት ላይ…"
 msgid "List"
 msgstr "ዝርዝር"
 
-#: src/utils/locale.ts
-msgid "Lithuanian"
-msgstr "ሊቱዌንያንኛ"
-
 #: src/components/ui/spinner.tsx
 msgid "Loading"
 msgstr "በመጫን ላይ"
@@ -2503,6 +2403,7 @@ msgid "Loading pending verdicts..."
 msgstr "Loading pending verdicts..."
 
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
+#: src/routes/dashboard/company/-components/candidate-resume-preview.tsx
 msgid "Loading preview…"
 msgstr "Loading preview…"
 
@@ -2588,21 +2489,9 @@ msgstr "ዋና አቅጣጫ"
 msgid "Make at least one resume public to control the timeline on your public CV."
 msgstr "Make at least one resume public to control the timeline on your public CV."
 
-#: src/utils/locale.ts
-msgid "Malay"
-msgstr "ማላይኛ"
-
-#: src/utils/locale.ts
-msgid "Malayalam"
-msgstr "ማላያላምኛ"
-
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "Manage profile"
 msgstr ""
-
-#: src/utils/locale.ts
-msgid "Marathi"
-msgstr "ማራቲኛ"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Margin (Horizontal)"
@@ -2652,9 +2541,13 @@ msgstr "ተጨማሪ ገንቢ እርምጃዎች"
 msgid "More than 3 years"
 msgstr "More than 3 years"
 
+#: src/routes/_home/-sections/features.tsx
+msgid "More than a skill list"
+msgstr ""
+
 #: src/routes/_home/-sections/faq.tsx
-msgid "Most verifications wrap up in 1–3 days depending on the skill and reviewer availability — no weeks of waiting around."
-msgstr "አብዛኛዎቹ ማረጋገጫዎች በ1â3 ቀናት ውስጥ ይጠቀለላሉ እንደ ክህሎት እና ገምጋሚው ተገኝነት â ምንም ሳምንቶች የሚቆዩበት ጊዜ የለም።"
+msgid "Most reviews take 1 to 3 days, depending on the skill and when a reviewer is free."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
 msgid "Move to"
@@ -2693,10 +2586,6 @@ msgstr ""
 #: src/routes/dashboard/admin/users.tsx
 msgid "Name, email, or @username…"
 msgstr "Name, email, or @username…"
-
-#: src/utils/locale.ts
-msgid "Nepali"
-msgstr "ኔፓሊኛ"
 
 #: src/dialogs/resume/sections/profile.tsx
 msgid "Network"
@@ -2884,8 +2773,8 @@ msgid "No matching types."
 msgstr ""
 
 #: src/routes/dashboard/company/match.tsx
-msgid "No matching vetted candidates found. Try adjusting the job description."
-msgstr "ምንም ተዛማጅ የተረጋገጡ እጩዎች አልተገኙም። የስራ መግለጫውን ለማስተካከል ይሞክሩ።"
+msgid "No matching vetted candidates found. Try a different job description or work authorization filter."
+msgstr ""
 
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "No profile"
@@ -2973,10 +2862,6 @@ msgstr "Node.js"
 msgid "Northline"
 msgstr "ኖርዝላይን"
 
-#: src/utils/locale.ts
-msgid "Norwegian"
-msgstr "ኖርዌጂያንኛ"
-
 #: src/routes/dashboard/admin/users.tsx
 #: src/routes/dashboard/admin/users.tsx
 msgid "Note"
@@ -2987,14 +2872,14 @@ msgstr "Note"
 msgid "Notes"
 msgstr "ማስታወሻዎች"
 
-#: src/utils/locale.ts
-msgid "Odia"
-msgstr "ኦዲያ"
-
 #. placeholder {0}: formatDefaultDate(item.reviewedAt)
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 msgid "on {0}"
+msgstr ""
+
+#: src/routes/_home/-sections/features.tsx
+msgid "One link, always current"
 msgstr ""
 
 #: src/routes/dashboard/work-authorization/index.tsx
@@ -3010,8 +2895,8 @@ msgid "Only PDF, JPG, JPEG, PNG, and ZIP files are allowed."
 msgstr ""
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Only your assigned reviewer sees the assignments you submit. On your public profile, you decide which verified skills to display — everything else stays private."
-msgstr "ያቀረቡትን ስራዎች የሚያየው የተመደበው ገምጋሚ ​​ብቻ ነው። በይፋዊ መገለጫዎ ላይ የትኞቹ የተረጋገጡ ክህሎቶች እንደሚያሳዩ ይወስናሉ - ሁሉም ነገር ግላዊ ሆኖ ይቆያል።"
+msgid "Only your assigned reviewer sees what you submit. You choose which verified skills appear on your public CV2.0."
+msgstr ""
 
 #: src/routes/dashboard/resumes/-components/menus/context-menu.tsx
 #: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
@@ -3066,6 +2951,10 @@ msgstr "Optimizing summary, experience, and skills for {0}"
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 msgid "Optional notes for the applicant..."
 msgstr "Optional notes for the applicant..."
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Optional. A filter only includes candidates who agreed to share work authorization."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Optionally, set a password so that only people with the password can view your resume through the link."
@@ -3173,12 +3062,8 @@ msgid "Pass"
 msgstr ""
 
 #: src/routes/_home/-sections/how-it-works.tsx
-msgid "Pass the review to earn a verified skill badge, boost your profile visibility, and let opportunities come to you."
-msgstr "የተረጋገጠ የክህሎት ባጅ ለማግኘት፣ የመገለጫዎን ታይነት ለማሳደግ እና እድሎች ወደ እርስዎ እንዲመጡ ለማድረግ ግምገማውን ይለፉ።"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Passive discovery"
-msgstr "ተገብሮ ግኝት"
+msgid "Pass, and the skill gets a verified badge on your CV2.0. You decide whether it shows."
+msgstr ""
 
 #: src/dialogs/auth/disable-two-factor.tsx
 #: src/dialogs/auth/enable-two-factor.tsx
@@ -3205,6 +3090,7 @@ msgstr "የይለፍ ቃል ጥበቃ ተነስቷል።"
 msgid "Paste a job description to find closely matching vetted candidates…"
 msgstr "በቅርበት የሚዛመዱ የተመረጡ እጩዎችን ለማግኘት የስራ መግለጫ ለጥፍ…"
 
+#: src/routes/dashboard/-components/contact-status.tsx
 #: src/routes/dashboard/admin/users.tsx
 #: src/routes/dashboard/settings/profile.tsx
 msgid "Pending"
@@ -3229,17 +3115,9 @@ msgstr "Pending verification"
 msgid "Period"
 msgstr "ወቅት"
 
-#: src/utils/locale.ts
-msgid "Persian"
-msgstr "ፐርሲያንኛ"
-
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Personality"
 msgstr "ስብዕና"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Personality & culture fit"
-msgstr "ስብዕና እና ባህል ተስማሚ"
 
 #: src/dialogs/resume/sections/reference.tsx
 #: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
@@ -3247,16 +3125,16 @@ msgid "Phone"
 msgstr "ስልክ"
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Pick a presentation that puts verification and outcomes first. Each card shows a real export layout from the builder — same document you share, with structure tuned for how people actually skim proof."
-msgstr "ማረጋገጫን እና ውጤቶችን በመጀመሪያ የሚያስቀምጥ የዝግጅት አቀራረብ ይምረጡ። እያንዳንዱ ካርድ ከገንቢው እውነተኛ ወደ ውጪ መላኪያ አቀማመጥ ያሳያል â እርስዎ የሚያጋሩት ተመሳሳይ ሰነድ፣ ሰዎች በትክክል እንዴት ማስረጃን እንደሚሳቡ የተስተካከለ መዋቅር ያለው።"
+msgid "Pick a layout for your CV2.0"
+msgstr ""
 
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "Pick a region to fill in your authorization details. Statuses already filled are shown next to each region."
 msgstr "Pick a region to fill in your authorization details. Statuses already filled are shown next to each region."
 
 #: src/routes/_home/-sections/how-it-works.tsx
-msgid "Pick skills to verify"
-msgstr "ለማረጋገጥ ችሎታዎችን ይምረጡ"
+msgid "Pick the skills you want checked first and choose a reviewer. You can add more later."
+msgstr ""
 
 #: src/utils/resume/section.tsx
 msgid "Picture"
@@ -3299,21 +3177,9 @@ msgstr "Please wait for AI availability to finish loading, then try again."
 msgid "Please wait while your PDF is being generated..."
 msgstr "እባክዎ የ PDF ፋይልዎ እየተመነጨ ሲሆን ይጠብቁ…"
 
-#: src/utils/locale.ts
-msgid "Polish"
-msgstr "ፖላንድኛ"
-
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Portrait"
 msgstr "ቀለም ፎቶ"
-
-#: src/utils/locale.ts
-msgid "Portuguese (Brazil)"
-msgstr "ፖርቹጋልኛ (ብራዚል)"
-
-#: src/utils/locale.ts
-msgid "Portuguese (Portugal)"
-msgstr "ፖርቹጋልኛ (ፖርቱጋል)"
 
 #: src/dialogs/resume/sections/experience.tsx
 #: src/dialogs/resume/sections/experience.tsx
@@ -3439,6 +3305,10 @@ msgstr ""
 msgid "Protect your resume from unauthorized access with a password"
 msgstr "የየታሪክዎን ከፍተኛ ያልተፈቀደ መዳረስ በይለፍ ቃል ይከላከሉት"
 
+#: src/routes/_home/-sections/features.tsx
+msgid "Prove what you can do one time. The badge stays on your CV2.0, so you don't repeat the same technical screen for every company."
+msgstr ""
+
 #: src/routes/dashboard/verification/index.tsx
 msgid "Provide a file or solution URL."
 msgstr ""
@@ -3476,6 +3346,10 @@ msgstr "የልብ ምት"
 msgid "Python/Django dashboard with interactive visualizations"
 msgstr "ፓይዘን/ጃንጎ ዳሽቦርድ በይነተገናኝ እይታዎች"
 
+#: src/routes/_home/-sections/faq.tsx
+msgid "Questions candidates ask"
+msgstr ""
+
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Queue"
 msgstr ""
@@ -3500,10 +3374,6 @@ msgstr "ቤተኛ የሞባይል መተግበሪያን በእውነተኛ ጊ�
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "Ready"
 msgstr ""
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Receive a practical assignment from your reviewer, submit your work, and get actionable feedback in a real conversation."
-msgstr "ከገምጋሚዎ የተግባር ስራ ተቀበል፣ ስራህን አስረክብ እና በእውነተኛ ውይይት ውስጥ ተግባራዊ ግብረመልስ አግኝ።"
 
 #: src/routes/dashboard/admin/users.tsx
 msgid "Recent sessions"
@@ -3547,6 +3417,10 @@ msgstr "Regenerate review"
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "Region"
 msgstr "Region"
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Regions"
+msgstr ""
 
 #: src/routes/dashboard/admin/users.tsx
 msgid "Rejected/issue"
@@ -3662,6 +3536,7 @@ msgstr "የይለፍ ቃልዎን በመዳግም ላይ…"
 msgid "Resolved"
 msgstr ""
 
+#: src/routes/dashboard/company/-components/candidate-resume-preview.tsx
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "Resume"
 msgstr "Resume"
@@ -3775,13 +3650,13 @@ msgstr ""
 msgid "Reviewers"
 msgstr ""
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Reviewers don't see who they're assessing, so your skills are judged on their merit — not your background."
-msgstr "ገምጋሚዎች ማንን እንደሚገመግሙ አያዩም፣ ስለዚህ የእርስዎ ችሎታ የሚመዘነው በእርስዎ ዳራ ሳይሆን በብቃታቸው ነው።"
-
 #: src/routes/_home/-sections/faq.tsx
-msgid "Reviewers evaluate your submission without seeing your name, employer, or background. If you're ever unhappy with an outcome, you can request a second opinion from a different reviewer."
-msgstr "ገምጋሚዎች የእርስዎን ስም፣ ቀጣሪ ወይም የኋላ ታሪክ ሳያዩ ያቀረቡትን ይገመግማሉ። በውጤቱ ደስተኛ ካልሆኑ፣ ከተለየ ገምጋሚ ​​ሁለተኛ አስተያየት መጠየቅ ይችላሉ።"
+msgid "Reviewers assess your work without seeing your name, employer, or background. If you think a result is wrong, contact us and we'll look into it."
+msgstr ""
+
+#: src/routes/_home/-sections/features.tsx
+msgid "Reviewers don't see your name, background, or where you live. They only see what you submitted."
+msgstr ""
 
 #: src/components/input/rich-input.tsx
 msgid "Right Align"
@@ -3803,10 +3678,6 @@ msgstr "የሚና እድገት"
 #: src/routes/dashboard/admin/users.tsx
 msgid "Role updated"
 msgstr "Role updated"
-
-#: src/utils/locale.ts
-msgid "Romanian"
-msgstr "ሮማኒያንኛ"
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Rotation"
@@ -4014,10 +3885,6 @@ msgstr "Select sponsorship requirement"
 msgid "Select status"
 msgstr "Select status"
 
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Select the skills you want endorsed and choose a reviewer for a personalized, scenario-based assessment."
-msgstr "እንዲጸድቁ የሚፈልጓቸውን ችሎታዎች ይምረጡ እና ለግል የተበጁ፣ በሁኔታዎች ላይ የተመሰረተ ግምገማ ገምጋሚ ​​ይምረጡ።"
-
 #: src/components/ui/combobox.tsx
 msgid "Select..."
 msgstr "ምረጥ..."
@@ -4050,10 +3917,6 @@ msgstr "ሲኒየር ሙሉ ቁልል ገንቢ"
 msgid "Separator"
 msgstr "መለያ መለያ"
 
-#: src/utils/locale.ts
-msgid "Serbian"
-msgstr "ሰርቢኛ"
-
 #: src/routes/dashboard/admin/users.tsx
 msgid "Session summary"
 msgstr "Session summary"
@@ -4085,8 +3948,8 @@ msgid "Shadow Width"
 msgstr "የጥላ ወፍራምነት"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Share anywhere, instantly"
-msgstr "በማንኛውም ቦታ, ወዲያውኑ ያጋሩ"
+msgid "Share a link or QR code on job boards, LinkedIn, or in an email. It always shows your latest verified skills, so there's no old PDF to keep updating."
+msgstr ""
 
 #: src/utils/resume/section.tsx
 msgid "Sharing"
@@ -4165,10 +4028,6 @@ msgstr "ወደ መለያዎ ይግቡ፣ ከዚያ አዲስ የማረጋገጫ 
 #: src/routes/auth/register.tsx
 msgid "Sign up"
 msgstr "መመዝገብ"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Signal density"
-msgstr "የሲግናል ጥግግት"
 
 #: src/routes/auth/-components/social-auth.tsx
 #: src/routes/auth/-components/social-auth.tsx
@@ -4253,6 +4112,10 @@ msgstr ""
 msgid "Skills"
 msgstr "ችሎታዎች"
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "Skills grouped by area with small labels, so your range shows without a long bullet list."
+msgstr ""
+
 #: src/routes/dashboard/job-search/-components/tailor-dialog.tsx
 msgid "Skip"
 msgstr "Skip"
@@ -4260,14 +4123,6 @@ msgstr "Skip"
 #: src/routes/_home/route.tsx
 msgid "Skip to main content"
 msgstr "ወደ ዋና ይዘት ዝለል"
-
-#: src/utils/locale.ts
-msgid "Slovak"
-msgstr "ስሎቫክኛ"
-
-#: src/utils/locale.ts
-msgid "Slovenian"
-msgstr "Slovenian"
 
 #: src/dialogs/resume/index.tsx
 msgid "Slug"
@@ -4308,11 +4163,8 @@ msgstr "ክፍተት (አቀባዊ)"
 msgid "Spanish"
 msgstr "ስፓኒሽ"
 
-#: src/routes/_home/-sections/templates.tsx
-msgid "Split identity and evidence panes; keeps personality context beside hard verification."
-msgstr "የማንነት እና የማስረጃ ፓነሎች የተከፈለ; ከጠንካራ ማረጋገጫ ጎን የስብዕና አውድ ይይዛል።"
-
 #: src/routes/dashboard/admin/users.tsx
+#: src/routes/dashboard/company/match.tsx
 msgid "Sponsorship"
 msgstr "Sponsorship"
 
@@ -4324,15 +4176,6 @@ msgstr "Sponsorship required"
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Square"
 msgstr "መስቀል"
-
-#: src/components/input/github-stars-button.tsx
-msgid "Star us on GitHub (opens in new tab)"
-msgstr "በ GitHub ላይ ኮከብ ስጡን (በአዲስ ታብ ይከፈታል)"
-
-#. placeholder {0}: starCount.toLocaleString()
-#: src/components/input/github-stars-button.tsx
-msgid "Star us on GitHub, currently {0} stars (opens in new tab)"
-msgstr "በ GitHub ላይ ኮከብ ስጡን፣ አሁን {0} ኮከቦች አሉ (በአዲስ ታብ ይከፈታል)"
 
 #: src/dialogs/resume/index.tsx
 msgid "Start building your resume by giving it a name."
@@ -4358,14 +4201,6 @@ msgstr "Status"
 #: src/hooks/use-form-blocker.tsx
 msgid "Stay"
 msgstr "ቆይ"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Stop chasing. Companies reach out directly to candidates whose verified skills match their requirements."
-msgstr "ማሳደዱን አቁም። ኩባንያዎች የተረጋገጠ ችሎታቸው ከመሥፈርቶቻቸው ጋር የሚዛመዱ እጩዎችን በቀጥታ ይደርሳሉ።"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Story arc"
-msgstr "ታሪክ ቅስት"
 
 #: src/components/input/rich-input.tsx
 msgid "Strike"
@@ -4420,10 +4255,6 @@ msgstr "Submitting..."
 msgid "Summary"
 msgstr "ማጠቃለያ"
 
-#: src/utils/locale.ts
-msgid "Swedish"
-msgstr "ስዊድንኛ"
-
 #: src/components/theme/toggle-button.tsx
 msgid "Switch to dark theme"
 msgstr "ወደ ጨለማ ገጽታ ቀይር"
@@ -4465,10 +4296,6 @@ msgstr "Tailoring failed"
 msgid "Tailoring your resume..."
 msgstr "Tailoring your resume..."
 
-#: src/utils/locale.ts
-msgid "Tamil"
-msgstr "ታሚልኛ"
-
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Task Management App"
 msgstr "የተግባር አስተዳደር መተግበሪያ"
@@ -4480,10 +4307,6 @@ msgstr "የቡድን ተጫዋች"
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Technical skills"
 msgstr "የቴክኒክ ችሎታዎች"
-
-#: src/utils/locale.ts
-msgid "Telugu"
-msgstr "ተሉጉኛ"
 
 #: src/utils/resume/section.tsx
 msgid "Template"
@@ -4501,10 +4324,6 @@ msgstr "Test connection"
 #: src/routes/builder/$resumeId/-sidebar/right/sections/design.tsx
 msgid "Text Color"
 msgstr "የጽሁፍ ቀለም"
-
-#: src/utils/locale.ts
-msgid "Thai"
-msgstr "ታይኛ"
 
 #: src/routes/dashboard/settings/api-keys.tsx
 msgid "The API key has been deleted successfully."
@@ -4557,6 +4376,10 @@ msgstr "There was a problem while generating the DOCX, please try again."
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
 msgid "There was a problem while generating the PDF, please try again in some time."
 msgstr "PDF በማመንጨት ጊዜ ችግኝ ተፈጥሯል፣ እባክዎን ጥቂት ጊዜ በኋላ ደግመው ይሞክሩ።"
+
+#: src/routes/_home/-sections/templates.tsx
+msgid "These are real exports from the builder. Each one puts your verified skills where a hiring manager looks first."
+msgstr ""
 
 #: src/components/ai/chat.tsx
 msgid "Thinking..."
@@ -4614,12 +4437,12 @@ msgid "This will generate a new API key to access the Skill Verdict API to allow
 msgstr "ይህ አዲስ API ቁልፍ የ Skill Verdict API ጋር እንዲገናኝ ያስችላል ማሽኖችም ከየታሪክ መረጃዎ ጋር እንዲያወያዩ ያደርጋል።"
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Tight vertical rhythm for mobile sharing — still readable when the viewport is narrow."
-msgstr "ለተንቀሳቃሽ ስልክ መጋራት ጥብቅ ቋሚ ሪትም â አሁንም የእይታ እይታው ጠባብ ሲሆን ይነበባል።"
+msgid "Tight spacing that still reads well on a phone."
+msgstr ""
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Timeline-forward narrative with milestones; good when your evidence has a clear before/after."
-msgstr "የጊዜ መስመር-ወደፊት ትረካ ከዋና ደረጃዎች ጋር; ማስረጃዎ በፊት/በኋላ ግልጽ ሆኖ ሲገኝ ጥሩ ነው።"
+msgid "Timeline"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "Tip: Give your API key a name, corresponding to the purpose of the key, to help you identify it later."
@@ -4685,10 +4508,6 @@ msgstr "የየታሪክዎን ተመልካቶች እና ዝቅተኛ የወረ�
 #: src/routes/auth/verify-email.tsx
 msgid "Try requesting a new verification link."
 msgstr "አዲስ የማረጋገጫ አገናኝ ለመጠየቅ ይሞክሩ።"
-
-#: src/utils/locale.ts
-msgid "Turkish"
-msgstr "ቱርክኛ"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
 msgid "Turn on public sharing to track how many times your resume has been viewed or downloaded. Only you can see your resume's statistics."
@@ -4778,9 +4597,9 @@ msgstr "ትእዛዝ ወይም ፍለጋ ይተይቡ..."
 msgid "Typography"
 msgstr "ታይፖግራፊ"
 
-#: src/utils/locale.ts
-msgid "Ukrainian"
-msgstr "ዩክሬንኛ"
+#: src/routes/dashboard/company/match.tsx
+msgid "UK status"
+msgstr ""
 
 #: src/routes/dashboard/verification/index.tsx
 msgid "Unable to load verification history right now."
@@ -4911,6 +4730,10 @@ msgstr "የይለፍ ቃልዎን አዘምኑ"
 msgid "Updated"
 msgstr "Updated"
 
+#: src/routes/dashboard/company/match.tsx
+msgid "Updated within days"
+msgstr ""
+
 #: src/dialogs/auth/change-password.tsx
 msgid "Updating your password..."
 msgstr "የይለፍ ቃልዎን በመዘመን ላይ…"
@@ -4932,6 +4755,18 @@ msgstr ""
 msgid "Upload Document"
 msgstr "Upload Document"
 
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Upload your CV"
+msgstr ""
+
+#: src/routes/_home/-sections/hero.tsx
+msgid "Upload your CV and we turn it into a live page you own. Senior engineers check your skills through real work, so hiring teams can trust what they see and you may not need to interview again."
+msgstr ""
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Upload your CV, pick what you want checked, and do a real piece of work with a senior engineer. That's the whole process."
+msgstr ""
+
 #: src/routes/dashboard/admin/users.tsx
 msgid "Uploaded documents"
 msgstr "Uploaded documents"
@@ -4948,6 +4783,10 @@ msgstr "Uploading..."
 msgid "URL"
 msgstr "URL"
 
+#: src/routes/dashboard/company/match.tsx
+msgid "USA status"
+msgstr ""
+
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 msgid "User ID"
 msgstr "User ID"
@@ -4963,10 +4802,6 @@ msgstr "የተጠቃሚ ስም"
 #: src/routes/dashboard/admin/users.tsx
 msgid "Users"
 msgstr "Users"
-
-#: src/utils/locale.ts
-msgid "Uzbek"
-msgstr "ኡዝቤክኛ"
 
 #: src/components/input/rich-input.tsx
 msgid "Valid URLs must start with http:// or https://."
@@ -5057,27 +4892,15 @@ msgstr "Verified by {0}"
 msgid "Verified experience"
 msgstr "የተረጋገጠ ልምድ"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Verified skill badges"
-msgstr "የተረጋገጡ የክህሎት ባጆች"
-
 #: src/routes/_home/-sections/statistics.tsx
 msgid "Verified skills"
 msgstr "የተረጋገጡ ክህሎቶች"
-
-#: src/routes/_home/-sections/footer.tsx
-msgid "Verified skills, honest feedback, and passive discovery — a living profile built on evidence, not keywords."
-msgstr "የተረጋገጡ ክህሎቶች፣ ሐቀኛ ግብረመልስ እና ተገብሮ ግኝት â በቁልፍ ቃላት ሳይሆን በማስረጃ ላይ የተገነባ ሕያው መገለጫ።"
 
 #: src/routes/auth/verify-2fa-backup.tsx
 #: src/routes/auth/verify-2fa.tsx
 #: src/routes/dashboard/verification/index.tsx
 msgid "Verify"
 msgstr "አረጋግጥ"
-
-#: src/routes/_home/-sections/hero.tsx
-msgid "Verify my skills"
-msgstr "ችሎታዬን አረጋግጥ"
 
 #: src/routes/auth/verify-2fa-backup.tsx
 msgid "Verify with a Backup Code"
@@ -5108,10 +4931,6 @@ msgstr "የይለፍ ቃል በማረጋገጥ ላይ…"
 msgid "Vetted candidate"
 msgstr "የተረጋገጠ እጩ"
 
-#: src/utils/locale.ts
-msgid "Vietnamese"
-msgstr "ቪትናምኛ"
-
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "View"
 msgstr ""
@@ -5121,6 +4940,7 @@ msgid "View details"
 msgstr "View details"
 
 #: src/routes/$username/$slug.tsx
+#: src/routes/dashboard/company/-components/candidate-card.tsx
 #: src/routes/dashboard/verification/index.tsx
 msgid "View profile"
 msgstr ""
@@ -5163,6 +4983,10 @@ msgstr "ኢሜልዎን ማረጋገጥ አልቻልንም"
 msgid "We sent a verification link to your email address."
 msgstr "የማረጋገጫ አገናኝ ወደ ኢሜል አድራሻዎ ልከናል።"
 
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "We turn it into your CV2.0 in seconds. It's a live page you own and can share anywhere."
+msgstr ""
+
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
 #: src/dialogs/resume/sections/education.tsx
@@ -5186,13 +5010,25 @@ msgstr "ይህን ክፍል ምን ልትሉት ትፈልጋለህ?"
 msgid "When locked, the resume cannot be updated or deleted."
 msgstr "ሲቆለፍ የየታሪክዎን ማቅረቢያ ማዘመን ወይም ማስወገድ አይቻልም።"
 
+#: src/routes/_home/-sections/features.tsx
+msgid "When your verified skills match a role, the company reaches out to you."
+msgstr ""
+
 #: src/routes/_home/-sections/faq.tsx
-msgid "Who can see my submissions and results?"
-msgstr "ማነው ያቀረብኩትን እና ውጤቶቼን ማየት የሚችለው?"
+msgid "Who can see my work and results?"
+msgstr ""
+
+#: src/routes/_home/-sections/templates.tsx
+msgid "Who you are on one side, the verified evidence on the other."
+msgstr ""
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Why candidates choose us"
-msgstr "ለምን እጩዎች እኛን ይመርጣሉ"
+msgid "Why join Skill Verdict"
+msgstr ""
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Work authorization"
+msgstr ""
 
 #: src/routes/dashboard/-components/sidebar.tsx
 #: src/routes/dashboard/work-authorization/index.tsx
@@ -5213,8 +5049,16 @@ msgid "Yes"
 msgstr "Yes"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes. Add or remove skills any time, and request re-verification as you level up. Your profile is designed to evolve with your career."
-msgstr "አዎ። በማንኛውም ጊዜ ችሎታዎችን ያክሉ ወይም ያስወግዱ፣ እና ደረጃ ሲያድጉ እንደገና ማረጋገጫ ይጠይቁ። መገለጫዎ ከስራዎ ጋር ለመሻሻል የተቀየሰ ነው።"
+msgid "Yes. Add skills or ask for another review whenever you like. Your CV2.0 changes as your career does."
+msgstr ""
+
+#: src/routes/_home/-sections/faq.tsx
+msgid "Yes. Experienced engineers can apply to review candidates and get paid for each completed assessment."
+msgstr ""
+
+#: src/routes/_home/-sections/faq.tsx
+msgid "Yes. It's a live page you own. Share the link or QR code on job boards, LinkedIn, or in an email, and it always shows your latest verified skills."
+msgstr ""
 
 #: src/routes/dashboard/job-search/-components/job-utils.ts
 msgid "Yesterday"
@@ -5228,6 +5072,10 @@ msgstr "በመግባትም ተጠቃሚ ስምዎን መጠቀም ትችላላ�
 msgid "You can now use account recovery and other features that require a verified email address."
 msgstr "አሁን የተረጋገጠ ኢሜል አድራሻ የሚፈልጉ የመለያ መልሶ ማግኛ እና ሌሎች ባህሪያትን መጠቀም ይችላሉ።"
 
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "You get a practical task, submit it, and talk it through with a senior reviewer."
+msgstr ""
+
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "You have no active cases."
 msgstr ""
@@ -5239,10 +5087,6 @@ msgstr "ያልተቀመጡ ለውጦች አሉዎት።"
 #: src/routes/auth/verify-email.tsx
 msgid "You must verify your email address before you can access Skill Verdict."
 msgstr "Skill Verdict ለመጠቀም ከመቻልዎ በፊት የኢሜል አድራሻዎን ማረጋገጥ አለብዎት።"
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "You pick the skills you want to endorse and a reviewer with relevant expertise. They assign a short, practical assessment, review your submission, and share actionable feedback. If you pass, the skill is added to your profile as a verified badge."
-msgstr "እርስዎ ለመደገፍ የሚፈልጓቸውን ክህሎቶች እና ተዛማጅ እውቀት ያለው ገምጋሚ ​​ይመርጣሉ። አጭር፣ ተግባራዊ ግምገማ ይመድባሉ፣ ያቀረቡትን ይገምግሙ እና ሊተገበር የሚችል ግብረመልስ ይጋራሉ። ካለፉ፣ ክህሎቱ እንደ የተረጋገጠ ባጅ መገለጫዎ ላይ ይታከላል።"
 
 #: src/routes/auth/forgot-password.tsx
 msgid "You've got mail!"
@@ -5260,9 +5104,17 @@ msgstr "መለያዎ ዘመናዊ ነው።"
 msgid "Your API key has been copied to the clipboard."
 msgstr "API ቁልፎት ወደ ቅንጥብ ሰሌዳ ተገልብጧል።"
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "Your career in order, milestone by milestone. Works well when your experience shows clear progression."
+msgstr ""
+
 #: src/routes/builder/$resumeId/index.tsx
 msgid "Your changes are saved automatically."
 msgstr "ለውጦችዎ በራስ-ሰር ይቀመጣሉ።"
+
+#: src/routes/_home/-sections/features.tsx
+msgid "Your CV2.0 also shows how you work: how you communicate, collaborate, and make decisions."
+msgstr ""
 
 #: src/routes/auth/verify-email.tsx
 msgid "Your email address is confirmed. You can continue using Skill Verdict."
@@ -5344,7 +5196,3 @@ msgstr "አቅርብ"
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Zoom out"
 msgstr "አጉር"
-
-#: src/utils/locale.ts
-msgid "Zulu"
-msgstr "ዙሉ"

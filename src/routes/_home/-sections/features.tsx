@@ -25,38 +25,38 @@ const getFeatures = (): Feature[] => [
   {
     id: "verified-skills",
     icon: SealCheckIcon,
-    title: t`Verified skill badges`,
-    description: t`Earn peer-endorsed badges from domain experts — turn claims into evidence employers can trust at a glance.`,
+    title: t`Get interviewed once`,
+    description: t`Prove what you can do one time. The badge stays on your CV2.0, so you don't repeat the same technical screen for every company.`,
   },
   {
     id: "bias-free-review",
     icon: EyeSlashIcon,
-    title: t`Anonymous, bias-free review`,
-    description: t`Reviewers don't see who they're assessing, so your skills are judged on their merit — not your background.`,
+    title: t`Judged on the work`,
+    description: t`Reviewers don't see your name, background, or where you live. They only see what you submitted.`,
   },
   {
     id: "passive-discovery",
     icon: TargetIcon,
-    title: t`Passive discovery`,
-    description: t`Stop chasing. Companies reach out directly to candidates whose verified skills match their requirements.`,
+    title: t`Get found instead of applying`,
+    description: t`When your verified skills match a role, the company reaches out to you.`,
   },
   {
     id: "personality-fit",
     icon: BrainIcon,
-    title: t`Personality & culture fit`,
-    description: t`Combine verified skills with research-backed personality insights so teams hire for both capability and fit.`,
+    title: t`More than a skill list`,
+    description: t`Your CV2.0 also shows how you work: how you communicate, collaborate, and make decisions.`,
   },
   {
     id: "share-anywhere",
     icon: QrCodeIcon,
-    title: t`Share anywhere, instantly`,
-    description: t`A unique QR code and public link make your profile shareable in person, online, and in recruiter searches.`,
+    title: t`One link, always current`,
+    description: t`Share a link or QR code on job boards, LinkedIn, or in an email. It always shows your latest verified skills, so there's no old PDF to keep updating.`,
   },
   {
     id: "growth-feedback",
     icon: CompassIcon,
-    title: t`Growth-focused feedback`,
-    description: t`Every assessment comes with actionable feedback, so you level up even when you're already getting hired.`,
+    title: t`Feedback you can use`,
+    description: t`Every review comes with notes from the reviewer, whether you pass or not.`,
   },
 ];
 
@@ -109,13 +109,13 @@ export function Features() {
         style={{ willChange: "transform, opacity" }}
       >
         <h2 className="text-2xl font-semibold tracking-tight md:text-4xl xl:text-5xl">
-          <Trans>Why candidates choose us</Trans>
+          <Trans>Why join Skill Verdict</Trans>
         </h2>
 
         <p className="max-w-2xl leading-relaxed text-muted-foreground">
           <Trans>
-            A profile that reflects what you can actually do — verified by people who know what they're looking at, and
-            built to travel with you wherever you go.
+            A vetted profile you own. Companies hiring remotely can find you, and you can stop filling in application
+            forms.
           </Trans>
         </p>
       </motion.div>

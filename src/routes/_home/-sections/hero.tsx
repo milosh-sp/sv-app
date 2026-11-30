@@ -38,9 +38,11 @@ export function Hero() {
               style={{ willChange: "transform, opacity" }}
             >
               <Trans>
-                <p className="font-medium tracking-tight text-muted-foreground md:text-lg">Your skills, finally,</p>
+                <p className="font-medium tracking-tight text-muted-foreground md:text-lg">
+                  Your CV, upgraded to CV2.0
+                </p>
                 <h1 className="mt-1 text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl">
-                  Proven. Not just claimed.
+                  Prove it once. Let companies come to you.
                 </h1>
               </Trans>
             </motion.div>
@@ -53,7 +55,7 @@ export function Hero() {
             >
               <Badge variant="secondary" className="h-auto gap-1.5 px-3 py-0.5">
                 <SparkleIcon aria-hidden="true" className="size-3.5" weight="fill" />
-                <Trans>Don't chase. Attract.</Trans>
+                <Trans>Built for remote work</Trans>
               </Badge>
             </motion.div>
 
@@ -66,8 +68,8 @@ export function Hero() {
               style={{ willChange: "transform, opacity" }}
             >
               <Trans>
-                Build a living profile backed by real evidence. Get your skills endorsed by domain experts in short,
-                practical reviews — and let opportunities come to you.
+                Upload your CV and we turn it into a live page you own. Senior engineers check your skills through real
+                work, so hiring teams can trust what they see and you may not need to interview again.
               </Trans>
             </motion.p>
 
@@ -86,7 +88,7 @@ export function Hero() {
                 render={
                   <Link to="/dashboard">
                     <span className="relative z-10 flex items-center gap-2">
-                      <Trans>Verify my skills</Trans>
+                      <Trans>Get hired</Trans>
                       <ArrowRightIcon
                         aria-hidden="true"
                         className="size-4 transition-transform group-hover:translate-x-0.5"

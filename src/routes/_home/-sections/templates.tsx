@@ -17,42 +17,42 @@ const getLayoutConcepts = (): LayoutConcept[] => [
     id: "northline",
     focus: t`Proof-first`,
     title: t`Northline`,
-    description: t`Hero statement up top, verified skills as the spine — built for reviewers who scan in seconds.`,
+    description: t`A short summary up top, then verified skills down the middle. Good for readers who skim.`,
     imageUrl: templates.bronzor.imageUrl,
   },
   {
     id: "relay",
-    focus: t`Signal density`,
+    focus: t`Dense`,
     title: t`Relay`,
-    description: t`Compact signal row for endorsements and recency — less chrome, more "what passed".`,
+    description: t`Endorsements and dates in one compact row, with little decoration.`,
     imageUrl: templates.chikorita.imageUrl,
   },
   {
     id: "arc",
-    focus: t`Story arc`,
+    focus: t`Timeline`,
     title: t`Arc`,
-    description: t`Timeline-forward narrative with milestones; good when your evidence has a clear before/after.`,
+    description: t`Your career in order, milestone by milestone. Works well when your experience shows clear progression.`,
     imageUrl: templates.rhyhorn.imageUrl,
   },
   {
     id: "cluster",
     focus: t`Skill clusters`,
     title: t`Cluster`,
-    description: t`Grouped capabilities with micro-labels — shows breadth without a wall of bullet points.`,
+    description: t`Skills grouped by area with small labels, so your range shows without a long bullet list.`,
     imageUrl: templates.azurill.imageUrl,
   },
   {
     id: "ledger",
     focus: t`Two-pane`,
     title: t`Ledger`,
-    description: t`Split identity and evidence panes; keeps personality context beside hard verification.`,
+    description: t`Who you are on one side, the verified evidence on the other.`,
     imageUrl: templates.ditgar.imageUrl,
   },
   {
     id: "pulse",
     focus: t`Compact`,
     title: t`Pulse`,
-    description: t`Tight vertical rhythm for mobile sharing — still readable when the viewport is narrow.`,
+    description: t`Tight spacing that still reads well on a phone.`,
     imageUrl: templates.kakuna.imageUrl,
   },
 ];
@@ -124,13 +124,13 @@ export function Templates() {
         style={{ willChange: "transform, opacity" }}
       >
         <h2 className="text-2xl font-semibold tracking-tight md:text-4xl xl:text-5xl">
-          <Trans>Layouts for evidence, not decoration</Trans>
+          <Trans>Pick a layout for your CV2.0</Trans>
         </h2>
 
         <p className="max-w-2xl leading-relaxed text-muted-foreground">
           <Trans>
-            Pick a presentation that puts verification and outcomes first. Each card shows a real export layout from the
-            builder — same document you share, with structure tuned for how people actually skim proof.
+            These are real exports from the builder. Each one puts your verified skills where a hiring manager looks
+            first.
           </Trans>
         </p>
       </motion.div>

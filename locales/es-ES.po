@@ -97,8 +97,8 @@ msgid "+{0} more uploaded"
 msgstr "+{0} más subidos"
 
 #: src/routes/_home/-sections/hero.tsx
-msgid "<0>Your skills, finally,</0><1>Proven. Not just claimed.</1>"
-msgstr "<0>Tus habilidades, por fin,</0><1>Probadas. No sólo reclamado.</1>"
+msgid "<0>Your CV, upgraded to CV2.0</0><1>Prove it once. Let companies come to you.</1>"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "1 month"
@@ -141,6 +141,10 @@ msgstr "Se ha enviado un enlace de confirmación a tu dirección de correo elect
 msgid "A link to your resume has been copied to clipboard."
 msgstr "Se ha copiado al portapapeles un enlace a tu currículum."
 
+#: src/routes/_home/-sections/footer.tsx
+msgid "A live CV2.0 with skills checked by senior engineers, so the right companies can find you."
+msgstr ""
+
 #: src/routes/auth/verify-email.tsx
 msgid "A new verification link has been sent to your email address."
 msgstr "Se ha enviado un nuevo enlace de verificación a tu dirección de correo electrónico."
@@ -148,10 +152,6 @@ msgstr "Se ha enviado un nuevo enlace de verificación a tu dirección de correo
 #: src/routes/dashboard/settings/profile.tsx
 msgid "A new verification link has been sent to your email address. Please check your inbox to verify your account."
 msgstr "Se ha enviado un nuevo enlace de verificación a tu dirección de correo electrónico. Revisa tu bandeja de entrada para verificar tu cuenta."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "A profile that reflects what you can actually do — verified by people who know what they're looking at, and built to travel with you wherever you go."
-msgstr "Un perfil que refleja lo que realmente puedes hacer: verificado por personas que saben lo que están viendo y creado para viajar contigo dondequiera que vayas."
 
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 #: src/routes/dashboard/admin/pending-verdicts.tsx
@@ -163,14 +163,19 @@ msgstr "Se requiere un motivo para anular."
 msgid "A resume with this slug already exists."
 msgstr "Ya existe un currículum con este slug."
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "A short summary up top, then verified skills down the middle. Good for readers who skim."
+msgstr ""
+
 #: src/routes/_home/-sections/features.tsx
-msgid "A unique QR code and public link make your profile shareable in person, online, and in recruiter searches."
-msgstr "Un código QR único y un enlace público hacen que su perfil se pueda compartir en persona, en línea y en búsquedas de reclutadores."
+msgid "A vetted profile you own. Companies hiring remotely can find you, and you can stop filling in application forms."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "A4"
 msgstr "A4"
 
+#: src/routes/dashboard/contact-requests.tsx
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Accept"
 msgstr "Aceptar"
@@ -338,10 +343,6 @@ msgstr "Administración"
 msgid "Advanced Filters"
 msgstr "Filtros avanzados"
 
-#: src/utils/locale.ts
-msgid "Afrikaans"
-msgstr "Afrikáans"
-
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "AI / ML"
 msgstr "AI / ML"
@@ -364,10 +365,6 @@ msgstr "Revisión con IA"
 #: src/dialogs/resume/ai-review.tsx
 msgid "AI review for {0}"
 msgstr "Revisión con IA para {0}"
-
-#: src/utils/locale.ts
-msgid "Albanian"
-msgstr "Albanés"
 
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Alex Smith"
@@ -394,10 +391,6 @@ msgstr "Permitir acceso público"
 msgid "Already have an account? <0/>"
 msgstr "¿Ya tienes una cuenta? <0/>"
 
-#: src/utils/locale.ts
-msgid "Amharic"
-msgstr "Amhárico"
-
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
 msgid "An error occurred while loading the page."
@@ -411,13 +404,17 @@ msgstr "Se ha producido un error desconocido al importar tu currículum."
 msgid "Analytical"
 msgstr "Analítico"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Anonymous, bias-free review"
-msgstr "Revisión anónima y libre de prejuicios"
-
 #: src/routes/dashboard/job-search/-components/search-filters.tsx
 msgid "Any level"
 msgstr "Cualquier nivel"
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Any sponsorship"
+msgstr ""
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Any status"
+msgstr ""
 
 #: src/routes/dashboard/job-search/-components/search-filters.tsx
 #: src/routes/dashboard/job-search/-components/search-filters.tsx
@@ -482,10 +479,6 @@ msgstr "Experiencia aprobada"
 #: src/routes/dashboard/admin/users.tsx
 msgid "Approved identity"
 msgstr "Identidad aprobada"
-
-#: src/utils/locale.ts
-msgid "Arabic"
-msgstr "Árabe"
 
 #: src/routes/_home/-sections/templates.tsx
 msgid "Arc"
@@ -607,10 +600,6 @@ msgstr "AWS"
 msgid "AWS Certified Solutions Architect"
 msgstr "AWS Certified Solutions Architect"
 
-#: src/utils/locale.ts
-msgid "Azerbaijani"
-msgstr "Azerí"
-
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 #: src/routes/dashboard/admin/pending-verdicts.tsx
@@ -648,8 +637,8 @@ msgid "Basics"
 msgstr "Lo esencial"
 
 #: src/routes/_home/-sections/footer.tsx
-msgid "Become a verifier"
-msgstr "Conviértete en un verificador"
+msgid "Become a reviewer"
+msgstr ""
 
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Before submitting verdicts, confirm that you agree to have your name displayed on verified skill badges."
@@ -658,10 +647,6 @@ msgstr "Antes de enviar veredictos, confirma que aceptas que tu nombre se muestr
 #: src/routes/dashboard/job-search/-components/job-detail.tsx
 msgid "Benefits"
 msgstr "Beneficios"
-
-#: src/utils/locale.ts
-msgid "Bengali"
-msgstr "Bengalí"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/typography.tsx
 msgctxt "Body Text (paragraphs, lists, etc.)"
@@ -684,21 +669,13 @@ msgstr "Ancho del borde"
 msgid "BSc Software Engineering"
 msgstr "Grado en Ingeniería de Software"
 
-#: src/routes/_home/-sections/hero.tsx
-msgid "Build a living profile backed by real evidence. Get your skills endorsed by domain experts in short, practical reviews — and let opportunities come to you."
-msgstr "Construya un perfil de vida respaldado por evidencia real. Obtenga el respaldo de sus habilidades por parte de expertos en el campo en revisiones breves y prácticas y deje que las oportunidades le lleguen."
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Build your profile"
-msgstr "Construye tu perfil"
-
 #: src/components/command-palette/index.tsx
 msgid "Builder Command Palette"
 msgstr "Paleta de comandos del editor"
 
-#: src/utils/locale.ts
-msgid "Bulgarian"
-msgstr "Búlgaro"
+#: src/routes/_home/-sections/hero.tsx
+msgid "Built for remote work"
+msgstr ""
 
 #: src/components/input/rich-input.tsx
 msgid "Bullet List"
@@ -710,8 +687,16 @@ msgid "Call link sent"
 msgstr "Enlace de llamada enviado"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Can I update my profile and re-verify skills later?"
-msgstr "¿Puedo actualizar mi perfil y volver a verificar mis habilidades más tarde?"
+msgid "Can I add skills later?"
+msgstr ""
+
+#: src/routes/_home/-sections/faq.tsx
+msgid "Can I become a reviewer?"
+msgstr ""
+
+#: src/routes/_home/-sections/faq.tsx
+msgid "Can I use my CV2.0 anywhere?"
+msgstr ""
 
 #: src/dialogs/auth/enable-two-factor.tsx
 #: src/dialogs/resume/sections/award.tsx
@@ -782,10 +767,6 @@ msgstr "Caso"
 msgid "Case accepted. Assessment instructions sent to the applicant."
 msgstr "Caso aceptado. Las instrucciones de la evaluación se enviaron al solicitante."
 
-#: src/utils/locale.ts
-msgid "Catalan"
-msgstr "Catalán"
-
 #: src/routes/dashboard/reviewer/-components/reviewer-context-panels.tsx
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Category"
@@ -829,14 +810,6 @@ msgstr "Revisa tu correo electrónico para encontrar un enlace para restablecer 
 msgid "Check your inbox"
 msgstr "Revisa tu bandeja de entrada"
 
-#: src/utils/locale.ts
-msgid "Chinese (Simplified)"
-msgstr "Chino (simplificado)"
-
-#: src/utils/locale.ts
-msgid "Chinese (Traditional)"
-msgstr "Chino (tradicional)"
-
 #: src/routes/dashboard/verification/index.tsx
 msgid "Choose a verification method:"
 msgstr "Elige un método de verificación:"
@@ -844,6 +817,10 @@ msgstr "Elige un método de verificación:"
 #: src/routes/dashboard/verification/index.tsx
 msgid "Choose File"
 msgstr "Elegir archivo"
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Choose what to verify"
+msgstr ""
 
 #: src/components/level/combobox.tsx
 msgid "Circle"
@@ -895,10 +872,6 @@ msgstr "Contraer"
 msgid "Columns"
 msgstr "Columnas"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Combine verified skills with research-backed personality insights so teams hire for both capability and fit."
-msgstr "Combine habilidades verificadas con conocimientos de personalidad respaldados por investigaciones para que los equipos contraten tanto por su capacidad como por su idoneidad."
-
 #: src/components/command-palette/index.tsx
 #: src/components/command-palette/index.tsx
 msgid "Command Palette"
@@ -916,21 +889,20 @@ msgstr "Comunidad"
 msgid "Compact"
 msgstr "Compacto"
 
-#: src/routes/_home/-sections/templates.tsx
-msgid "Compact signal row for endorsements and recency — less chrome, more \"what passed\"."
-msgstr "Fila compacta de señales para respaldos y actualidad: menos adornos, más \"lo que se aprobó\"."
+#: src/routes/_home/-sections/faq.tsx
+msgid "Companies find you. When your verified skills match a role they're hiring for, they can contact you directly."
+msgstr ""
 
 #: src/dialogs/resume/sections/experience.tsx
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/settings/profile.tsx
 msgid "Company"
 msgstr "Empresa"
 
 #: src/routes/dashboard/contact-requests.tsx
 msgid "Company email shared after you accept"
 msgstr ""
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Complete the assessment"
-msgstr "Completa la evaluación"
 
 #. placeholder {0}: item.reviewedBy.name
 #. placeholder {1}: item.reviewedBy.email
@@ -977,10 +949,6 @@ msgstr "Confirmando..."
 #: src/routes/dashboard/settings/authentication/-components/social-provider.tsx
 msgid "Connect"
 msgstr "Conectar"
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Connect your professional accounts and portfolio to instantly build a living, evidence-backed profile that showcases real experience."
-msgstr "Conecte sus cuentas profesionales y su cartera para crear instantáneamente un perfil vivo, respaldado por evidencia, que muestre una experiencia real."
 
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "Consent"
@@ -1270,20 +1238,12 @@ msgstr "Secciones personalizadas"
 msgid "CV / resume"
 msgstr "CV / currículum"
 
-#: src/utils/locale.ts
-msgid "Czech"
-msgstr "Checo"
-
 #: src/components/command-palette/pages/navigation.tsx
 #: src/components/command-palette/pages/navigation.tsx
 #: src/routes/dashboard/-components/sidebar.tsx
 #: src/routes/dashboard/settings/danger-zone.tsx
 msgid "Danger Zone"
 msgstr "Zona de peligro"
-
-#: src/utils/locale.ts
-msgid "Danish"
-msgstr "Danés"
 
 #: src/components/user/dropdown-menu.tsx
 #: src/utils/theme.ts
@@ -1367,6 +1327,10 @@ msgstr "Eliminando tu clave API..."
 msgid "Deleting your resume..."
 msgstr "Eliminando tu currículum..."
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "Dense"
+msgstr ""
+
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
 #: src/dialogs/resume/sections/education.tsx
@@ -1430,6 +1394,14 @@ msgstr "Nombre de usuario visible"
 msgid "Displays the mobile sidebar."
 msgstr "Muestra la barra lateral móvil."
 
+#: src/routes/_home/-sections/faq.tsx
+msgid "Do companies find me, or do I have to apply?"
+msgstr ""
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Do the work"
+msgstr ""
+
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Docker"
 msgstr "Docker"
@@ -1443,10 +1415,6 @@ msgstr "Documento"
 #: src/routes/dashboard/admin/identity.tsx
 msgid "Documents"
 msgstr "Documentos"
-
-#: src/routes/_home/-sections/hero.tsx
-msgid "Don't chase. Attract."
-msgstr "No persigas. Atraer."
 
 #: src/routes/auth/login.tsx
 msgid "Don't have an account? <0/>"
@@ -1521,10 +1489,6 @@ msgstr "Duplica tu currículum para crear uno nuevo, igual que el original."
 msgid "Duplicating your resume..."
 msgstr "Duplicando tu currículum..."
 
-#: src/utils/locale.ts
-msgid "Dutch"
-msgstr "Neerlandés"
-
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "E-commerce Platform"
 msgstr "Plataforma de comercio electrónico"
@@ -1552,14 +1516,6 @@ msgstr "p. ej., Trabajador cualificado"
 #: src/routes/dashboard/admin/ai.tsx
 msgid "e.g., gpt-4, claude-3-opus, gemini-pro"
 msgstr "por ejemplo, gpt-4, claude-3-opus, gemini-pro"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Earn peer-endorsed badges from domain experts — turn claims into evidence employers can trust at a glance."
-msgstr "Obtenga insignias respaldadas por expertos en el dominio y convierta las afirmaciones en evidencia en la que los empleadores puedan confiar de un vistazo."
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Earn your verdict"
-msgstr "Gana tu veredicto"
 
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "Edit reviewer profile"
@@ -1622,13 +1578,13 @@ msgstr "Habilitando la protección con contraseña..."
 msgid "Enabling two-factor authentication..."
 msgstr "Habilitando la autenticación de doble factor..."
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "Endorsements and dates in one compact row, with little decoration."
+msgstr ""
+
 #: src/utils/locale.ts
 msgid "English"
 msgstr "Inglés"
-
-#: src/utils/locale.ts
-msgid "English (United Kingdom)"
-msgstr "Inglés (Reino Unido)"
 
 #: src/routes/dashboard/admin/ai.tsx
 #: src/routes/dashboard/admin/job-search.tsx
@@ -1663,9 +1619,13 @@ msgstr "Introduce tu contraseña para confirmar la configuración de la autentic
 msgid "Enter your password to disable two-factor authentication. Your account will be less secure without 2FA enabled."
 msgstr "Introduce tu contraseña para deshabilitar la autenticación de doble factor. Tu cuenta será menos segura sin 2FA habilitada."
 
+#: src/routes/dashboard/company/match.tsx
+msgid "EU status"
+msgstr ""
+
 #: src/routes/_home/-sections/features.tsx
-msgid "Every assessment comes with actionable feedback, so you level up even when you're already getting hired."
-msgstr "Cada evaluación incluye comentarios prácticos, por lo que puedes subir de nivel incluso cuando ya te están contratando."
+msgid "Every review comes with notes from the reviewer, whether you pass or not."
+msgstr ""
 
 #: src/routes/dashboard/job-search/-components/use-job-search.ts
 msgid "Exclude {value}"
@@ -1819,6 +1779,10 @@ msgstr "Favoritos"
 msgid "Features"
 msgstr "Funciones"
 
+#: src/routes/_home/-sections/features.tsx
+msgid "Feedback you can use"
+msgstr ""
+
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "File must be 5 MB or smaller."
 msgstr "El archivo debe tener 5 MB o menos."
@@ -1878,10 +1842,6 @@ msgstr "El veredicto final difiere de tu propuesta."
 msgid "Find matches"
 msgstr "encontrar coincidencias"
 
-#: src/utils/locale.ts
-msgid "Finnish"
-msgstr "Finés"
-
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "First name"
 msgstr "Nombre"
@@ -1933,10 +1893,6 @@ msgctxt "Page Format (A4, Letter or Free-Form)"
 msgid "Format"
 msgstr "Formato"
 
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Four simple steps to turn your claims into evidence. No keyword stuffing, no job-title theatre — just practical assessments reviewed by domain experts."
-msgstr "Cuatro sencillos pasos para convertir sus afirmaciones en evidencia. Sin exceso de palabras clave, sin teatro de títulos de trabajo: solo evaluaciones prácticas revisadas por expertos en el campo."
-
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Free-Form"
 msgstr "Libre"
@@ -1948,14 +1904,6 @@ msgstr "Enlace de freelancer"
 #: src/routes/dashboard/verification/index.tsx
 msgid "Freelancer Profile Link"
 msgstr "Enlace al perfil de freelancer"
-
-#: src/utils/locale.ts
-msgid "French"
-msgstr "Francés"
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "Frequently Asked Questions"
-msgstr "Preguntas frecuentes"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
 msgid "Full Width"
@@ -1985,9 +1933,29 @@ msgstr "Alemán"
 msgid "Get AI feedback on what is strong in this resume and what should be improved."
 msgstr "Obtén comentarios de la IA sobre los puntos fuertes de este currículum y lo que debería mejorarse."
 
+#: src/routes/_home/-sections/features.tsx
+msgid "Get found instead of applying"
+msgstr ""
+
+#: src/routes/_home/-sections/hero.tsx
+msgid "Get hired"
+msgstr ""
+
+#: src/routes/_home/-sections/features.tsx
+msgid "Get interviewed once"
+msgstr ""
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Get started"
+msgstr ""
+
 #: src/routes/_home/-sections/footer.tsx
 msgid "Get verified"
 msgstr "Obtener verificado"
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Get your verdict"
+msgstr ""
 
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Give consent"
@@ -2017,21 +1985,9 @@ msgstr "Google Professional Cloud Architect"
 msgid "Grade"
 msgstr "Calificación"
 
-#: src/utils/locale.ts
-msgid "Greek"
-msgstr "Griego"
-
 #: src/routes/dashboard/resumes/index.tsx
 msgid "Grid"
 msgstr "Cuadrícula"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Grouped capabilities with micro-labels — shows breadth without a wall of bullet points."
-msgstr "Las capacidades agrupadas con microetiquetas muestran amplitud sin un muro de viñetas."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Growth-focused feedback"
-msgstr "Comentarios centrados en el crecimiento"
 
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Harvard University"
@@ -2070,10 +2026,6 @@ msgstr "Encabezado 6"
 msgid "Headline"
 msgstr "Título"
 
-#: src/utils/locale.ts
-msgid "Hebrew"
-msgstr "Hebreo"
-
 #: src/routes/dashboard/settings/preferences.tsx
 msgid "Help translate the app to your language"
 msgstr "Ayuda a traducir la aplicación a tu idioma"
@@ -2085,10 +2037,6 @@ msgstr "Aquí tienes una variedad de plantillas de currículum para diferentes p
 #: src/dialogs/api-key/create.tsx
 msgid "Here's your new API key"
 msgstr "Aquí tienes tu nueva clave API"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Hero statement up top, verified skills as the spine — built for reviewers who scan in seconds."
-msgstr "Declaración de héroe en la parte superior, habilidades verificadas como la columna vertebral, diseñadas para revisores que escanean en segundos."
 
 #: src/components/level/combobox.tsx
 #: src/dialogs/resume/sections/language.tsx
@@ -2116,10 +2064,6 @@ msgstr "Ocultar detalles"
 msgid "Highlight"
 msgstr "Resaltado"
 
-#: src/utils/locale.ts
-msgid "Hindi"
-msgstr "Hindi"
-
 #: src/routes/dashboard/admin/experience-queue.tsx
 #: src/routes/dashboard/admin/identity.tsx
 #: src/routes/dashboard/admin/pending-verdicts.tsx
@@ -2136,18 +2080,14 @@ msgstr "Inicio"
 msgid "How do I use the API?"
 msgstr "¿Cómo uso la API?"
 
-#: src/routes/_home/-sections/faq.tsx
-msgid "How does skill verification work?"
-msgstr "¿Cómo funciona la verificación de habilidades?"
-
 #: src/routes/_home/-sections/footer.tsx
 #: src/routes/_home/-sections/how-it-works.tsx
 msgid "How it works"
 msgstr "como funciona"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "How long does a verification take?"
-msgstr "¿Cuánto tiempo lleva una verificación?"
+msgid "How long does verification take?"
+msgstr ""
 
 #: src/routes/dashboard/verification/index.tsx
 msgid "https://github.com/you/your-solution"
@@ -2156,14 +2096,6 @@ msgstr "https://github.com/you/your-solution"
 #: src/routes/dashboard/verification/index.tsx
 msgid "https://www.upwork.com/freelancers/~..."
 msgstr "https://www.upwork.com/freelancers/~..."
-
-#: src/utils/locale.ts
-msgid "Hungarian"
-msgstr "Húngaro"
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "I am ready to start"
-msgstr "Estoy listo para empezar"
 
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "I consent to sharing my work authorization details with employers for matching."
@@ -2242,10 +2174,6 @@ msgstr "Importando..."
 msgid "Include Keywords"
 msgstr "Incluir palabras clave"
 
-#: src/utils/locale.ts
-msgid "Indonesian"
-msgstr "Indonesio"
-
 #: src/components/input/rich-input.tsx
 msgid "Inline Code"
 msgstr "Código en línea"
@@ -2268,8 +2196,8 @@ msgid "Intern"
 msgstr "Becario"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Is the review really unbiased?"
-msgstr "¿La revisión es realmente imparcial?"
+msgid "Is the review fair?"
+msgstr ""
 
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 msgid "Issue"
@@ -2283,17 +2211,9 @@ msgstr "Fecha de emisión"
 msgid "Issuer"
 msgstr "Emisor"
 
-#: src/utils/locale.ts
-msgid "Italian"
-msgstr "Italiano"
-
 #: src/components/input/rich-input.tsx
 msgid "Italic"
 msgstr "Cursiva"
-
-#: src/utils/locale.ts
-msgid "Japanese"
-msgstr "Japonés"
 
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "JavaScript"
@@ -2321,26 +2241,18 @@ msgstr "La búsqueda de empleo aún no está configurada. Contacta con un admini
 msgid "Job Search Not Available"
 msgstr "Búsqueda de empleo no disponible"
 
+#: src/routes/_home/-sections/features.tsx
+msgid "Judged on the work"
+msgstr ""
+
 #: src/components/input/rich-input.tsx
 msgid "Justify Align"
 msgstr "Justificar"
-
-#: src/utils/locale.ts
-msgid "Kannada"
-msgstr "Canarés"
 
 #: src/dialogs/resume/sections/interest.tsx
 #: src/dialogs/resume/sections/skill.tsx
 msgid "Keywords"
 msgstr "Palabras clave"
-
-#: src/utils/locale.ts
-msgid "Khmer"
-msgstr "Jemer"
-
-#: src/utils/locale.ts
-msgid "Korean"
-msgstr "Coreano"
 
 #: src/components/input/url-input.tsx
 msgid "Label"
@@ -2404,17 +2316,9 @@ msgstr "Última visualización el {0}"
 msgid "Latest CV / resume"
 msgstr "CV / currículum más reciente"
 
-#: src/utils/locale.ts
-msgid "Latvian"
-msgstr "Letón"
-
 #: src/utils/resume/section.tsx
 msgid "Layout"
 msgstr "Diseño"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Layouts for evidence, not decoration"
-msgstr "Diseños para evidencia, no decoración."
 
 #: src/hooks/use-form-blocker.tsx
 msgid "Leave"
@@ -2482,10 +2386,6 @@ msgstr "Vinculando tu cuenta de {providerName}..."
 msgid "List"
 msgstr "Lista"
 
-#: src/utils/locale.ts
-msgid "Lithuanian"
-msgstr "Lituano"
-
 #: src/components/ui/spinner.tsx
 msgid "Loading"
 msgstr "Cargando"
@@ -2503,6 +2403,7 @@ msgid "Loading pending verdicts..."
 msgstr "Cargando veredictos pendientes..."
 
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
+#: src/routes/dashboard/company/-components/candidate-resume-preview.tsx
 msgid "Loading preview…"
 msgstr "Cargando vista previa…"
 
@@ -2588,21 +2489,9 @@ msgstr "Navegación principal"
 msgid "Make at least one resume public to control the timeline on your public CV."
 msgstr "Haz público al menos un currículum para controlar la cronología de tu CV público."
 
-#: src/utils/locale.ts
-msgid "Malay"
-msgstr "Malayo"
-
-#: src/utils/locale.ts
-msgid "Malayalam"
-msgstr "Malayalam"
-
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "Manage profile"
 msgstr "Gestionar perfil"
-
-#: src/utils/locale.ts
-msgid "Marathi"
-msgstr "Maratí"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Margin (Horizontal)"
@@ -2652,9 +2541,13 @@ msgstr "Más acciones de constructor"
 msgid "More than 3 years"
 msgstr "Más de 3 años"
 
+#: src/routes/_home/-sections/features.tsx
+msgid "More than a skill list"
+msgstr ""
+
 #: src/routes/_home/-sections/faq.tsx
-msgid "Most verifications wrap up in 1–3 days depending on the skill and reviewer availability — no weeks of waiting around."
-msgstr "La mayoría de las verificaciones finalizan en 1 a 3 días, dependiendo de la habilidad y la disponibilidad del revisor, sin semanas de espera."
+msgid "Most reviews take 1 to 3 days, depending on the skill and when a reviewer is free."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
 msgid "Move to"
@@ -2693,10 +2586,6 @@ msgstr "Nombre, correo, @usuario o etiqueta…"
 #: src/routes/dashboard/admin/users.tsx
 msgid "Name, email, or @username…"
 msgstr "Nombre, correo o @usuario…"
-
-#: src/utils/locale.ts
-msgid "Nepali"
-msgstr "Nepalí"
 
 #: src/dialogs/resume/sections/profile.tsx
 msgid "Network"
@@ -2884,8 +2773,8 @@ msgid "No matching types."
 msgstr "No hay tipos coincidentes."
 
 #: src/routes/dashboard/company/match.tsx
-msgid "No matching vetted candidates found. Try adjusting the job description."
-msgstr "No se encontraron candidatos examinados coincidentes. Intente ajustar la descripción del trabajo."
+msgid "No matching vetted candidates found. Try a different job description or work authorization filter."
+msgstr ""
 
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "No profile"
@@ -2973,10 +2862,6 @@ msgstr "Node.js"
 msgid "Northline"
 msgstr "Línea norte"
 
-#: src/utils/locale.ts
-msgid "Norwegian"
-msgstr "Noruego"
-
 #: src/routes/dashboard/admin/users.tsx
 #: src/routes/dashboard/admin/users.tsx
 msgid "Note"
@@ -2987,15 +2872,15 @@ msgstr "Nota"
 msgid "Notes"
 msgstr "Notas"
 
-#: src/utils/locale.ts
-msgid "Odia"
-msgstr "Oriya"
-
 #. placeholder {0}: formatDefaultDate(item.reviewedAt)
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 msgid "on {0}"
 msgstr "el {0}"
+
+#: src/routes/_home/-sections/features.tsx
+msgid "One link, always current"
+msgstr ""
 
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "Only employers with permission can use these fields for filtering."
@@ -3010,8 +2895,8 @@ msgid "Only PDF, JPG, JPEG, PNG, and ZIP files are allowed."
 msgstr "Solo se permiten archivos PDF, JPG, JPEG, PNG y ZIP."
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Only your assigned reviewer sees the assignments you submit. On your public profile, you decide which verified skills to display — everything else stays private."
-msgstr "Solo el revisor asignado ve las tareas que usted envía. En tu perfil público, tú decides qué habilidades verificadas mostrar; todo lo demás permanece privado."
+msgid "Only your assigned reviewer sees what you submit. You choose which verified skills appear on your public CV2.0."
+msgstr ""
 
 #: src/routes/dashboard/resumes/-components/menus/context-menu.tsx
 #: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
@@ -3066,6 +2951,10 @@ msgstr "Optimizar el resumen, la experiencia y las habilidades para {0}"
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 msgid "Optional notes for the applicant..."
 msgstr "Notas opcionales para el solicitante..."
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Optional. A filter only includes candidates who agreed to share work authorization."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Optionally, set a password so that only people with the password can view your resume through the link."
@@ -3173,12 +3062,8 @@ msgid "Pass"
 msgstr "Aprobado"
 
 #: src/routes/_home/-sections/how-it-works.tsx
-msgid "Pass the review to earn a verified skill badge, boost your profile visibility, and let opportunities come to you."
-msgstr "Pase la revisión para obtener una insignia de habilidad verificada, aumentar la visibilidad de su perfil y dejar que le lleguen oportunidades."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Passive discovery"
-msgstr "Descubrimiento pasivo"
+msgid "Pass, and the skill gets a verified badge on your CV2.0. You decide whether it shows."
+msgstr ""
 
 #: src/dialogs/auth/disable-two-factor.tsx
 #: src/dialogs/auth/enable-two-factor.tsx
@@ -3205,6 +3090,7 @@ msgstr "La protección con contraseña se ha habilitado."
 msgid "Paste a job description to find closely matching vetted candidates…"
 msgstr "Pegue una descripción del trabajo para encontrar candidatos examinados que coincidan..."
 
+#: src/routes/dashboard/-components/contact-status.tsx
 #: src/routes/dashboard/admin/users.tsx
 #: src/routes/dashboard/settings/profile.tsx
 msgid "Pending"
@@ -3229,17 +3115,9 @@ msgstr "Verificación pendiente"
 msgid "Period"
 msgstr "Periodo"
 
-#: src/utils/locale.ts
-msgid "Persian"
-msgstr "Persa"
-
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Personality"
 msgstr "Personalidad"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Personality & culture fit"
-msgstr "Personalidad y cultura encajan"
 
 #: src/dialogs/resume/sections/reference.tsx
 #: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
@@ -3247,16 +3125,16 @@ msgid "Phone"
 msgstr "Teléfono"
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Pick a presentation that puts verification and outcomes first. Each card shows a real export layout from the builder — same document you share, with structure tuned for how people actually skim proof."
-msgstr "Elija una presentación que dé prioridad a la verificación y los resultados. Cada tarjeta muestra un diseño de exportación real del creador: el mismo documento que usted comparte, con una estructura adaptada a cómo las personas realmente lo prueban por encima."
+msgid "Pick a layout for your CV2.0"
+msgstr ""
 
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "Pick a region to fill in your authorization details. Statuses already filled are shown next to each region."
 msgstr "Elige una región para completar los datos de tu permiso de trabajo. Los estados ya completados se muestran junto a cada región."
 
 #: src/routes/_home/-sections/how-it-works.tsx
-msgid "Pick skills to verify"
-msgstr "Elija habilidades para verificar"
+msgid "Pick the skills you want checked first and choose a reviewer. You can add more later."
+msgstr ""
 
 #: src/utils/resume/section.tsx
 msgid "Picture"
@@ -3299,21 +3177,9 @@ msgstr "Espera a que termine de cargarse la disponibilidad de la IA e inténtalo
 msgid "Please wait while your PDF is being generated..."
 msgstr "Espera mientras se genera tu PDF..."
 
-#: src/utils/locale.ts
-msgid "Polish"
-msgstr "Polaco"
-
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Portrait"
 msgstr "Vertical"
-
-#: src/utils/locale.ts
-msgid "Portuguese (Brazil)"
-msgstr "Portugués (Brasil)"
-
-#: src/utils/locale.ts
-msgid "Portuguese (Portugal)"
-msgstr "Portugués (Portugal)"
 
 #: src/dialogs/resume/sections/experience.tsx
 #: src/dialogs/resume/sections/experience.tsx
@@ -3439,6 +3305,10 @@ msgstr "Propuesto: Aprobado"
 msgid "Protect your resume from unauthorized access with a password"
 msgstr "Protege tu currículum del acceso no autorizado con una contraseña"
 
+#: src/routes/_home/-sections/features.tsx
+msgid "Prove what you can do one time. The badge stays on your CV2.0, so you don't repeat the same technical screen for every company."
+msgstr ""
+
 #: src/routes/dashboard/verification/index.tsx
 msgid "Provide a file or solution URL."
 msgstr "Proporciona un archivo o una URL de la solución."
@@ -3476,6 +3346,10 @@ msgstr "Legumbres"
 msgid "Python/Django dashboard with interactive visualizations"
 msgstr "Panel de Python/Django con visualizaciones interactivas"
 
+#: src/routes/_home/-sections/faq.tsx
+msgid "Questions candidates ask"
+msgstr ""
+
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Queue"
 msgstr "Cola"
@@ -3500,10 +3374,6 @@ msgstr "Aplicación móvil React Native con sincronización en tiempo real"
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "Ready"
 msgstr "Listo"
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Receive a practical assignment from your reviewer, submit your work, and get actionable feedback in a real conversation."
-msgstr "Reciba una tarea práctica de su revisor, envíe su trabajo y obtenga comentarios prácticos en una conversación real."
 
 #: src/routes/dashboard/admin/users.tsx
 msgid "Recent sessions"
@@ -3547,6 +3417,10 @@ msgstr "Regenerar revisión"
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "Region"
 msgstr "Región"
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Regions"
+msgstr ""
 
 #: src/routes/dashboard/admin/users.tsx
 msgid "Rejected/issue"
@@ -3662,6 +3536,7 @@ msgstr "Restableciendo tu contraseña..."
 msgid "Resolved"
 msgstr "Resuelto"
 
+#: src/routes/dashboard/company/-components/candidate-resume-preview.tsx
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "Resume"
 msgstr "Currículum"
@@ -3775,13 +3650,13 @@ msgstr "Revisor:"
 msgid "Reviewers"
 msgstr "Revisores"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Reviewers don't see who they're assessing, so your skills are judged on their merit — not your background."
-msgstr "Los revisores no ven a quién están evaluando, por lo que sus habilidades se juzgan por sus méritos, no por sus antecedentes."
-
 #: src/routes/_home/-sections/faq.tsx
-msgid "Reviewers evaluate your submission without seeing your name, employer, or background. If you're ever unhappy with an outcome, you can request a second opinion from a different reviewer."
-msgstr "Los revisores evalúan su envío sin ver su nombre, empleador o antecedentes. Si alguna vez no está satisfecho con un resultado, puede solicitar una segunda opinión de un revisor diferente."
+msgid "Reviewers assess your work without seeing your name, employer, or background. If you think a result is wrong, contact us and we'll look into it."
+msgstr ""
+
+#: src/routes/_home/-sections/features.tsx
+msgid "Reviewers don't see your name, background, or where you live. They only see what you submitted."
+msgstr ""
 
 #: src/components/input/rich-input.tsx
 msgid "Right Align"
@@ -3803,10 +3678,6 @@ msgstr "Progresión de puestos"
 #: src/routes/dashboard/admin/users.tsx
 msgid "Role updated"
 msgstr "Rol actualizado"
-
-#: src/utils/locale.ts
-msgid "Romanian"
-msgstr "Rumano"
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Rotation"
@@ -4014,10 +3885,6 @@ msgstr "Seleccionar necesidad de patrocinio"
 msgid "Select status"
 msgstr "Seleccionar estado"
 
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Select the skills you want endorsed and choose a reviewer for a personalized, scenario-based assessment."
-msgstr "Seleccione las habilidades que desea respaldar y elija un revisor para una evaluación personalizada basada en escenarios."
-
 #: src/components/ui/combobox.tsx
 msgid "Select..."
 msgstr "Seleccionar..."
@@ -4050,10 +3917,6 @@ msgstr "Desarrollador Senior Full Stack"
 msgid "Separator"
 msgstr "Separador"
 
-#: src/utils/locale.ts
-msgid "Serbian"
-msgstr "Serbio"
-
 #: src/routes/dashboard/admin/users.tsx
 msgid "Session summary"
 msgstr "Resumen de sesiones"
@@ -4085,8 +3948,8 @@ msgid "Shadow Width"
 msgstr "Ancho de la sombra"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Share anywhere, instantly"
-msgstr "Comparte en cualquier lugar, al instante"
+msgid "Share a link or QR code on job boards, LinkedIn, or in an email. It always shows your latest verified skills, so there's no old PDF to keep updating."
+msgstr ""
 
 #: src/utils/resume/section.tsx
 msgid "Sharing"
@@ -4165,10 +4028,6 @@ msgstr "Inicia sesión en tu cuenta y luego solicita un nuevo correo de verifica
 #: src/routes/auth/register.tsx
 msgid "Sign up"
 msgstr "Registrarse"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Signal density"
-msgstr "Densidad de señal"
 
 #: src/routes/auth/-components/social-auth.tsx
 #: src/routes/auth/-components/social-auth.tsx
@@ -4253,6 +4112,10 @@ msgstr "habilidades"
 msgid "Skills"
 msgstr "Habilidades"
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "Skills grouped by area with small labels, so your range shows without a long bullet list."
+msgstr ""
+
 #: src/routes/dashboard/job-search/-components/tailor-dialog.tsx
 msgid "Skip"
 msgstr "Saltar"
@@ -4260,14 +4123,6 @@ msgstr "Saltar"
 #: src/routes/_home/route.tsx
 msgid "Skip to main content"
 msgstr "Saltar al contenido principal"
-
-#: src/utils/locale.ts
-msgid "Slovak"
-msgstr "Eslovaco"
-
-#: src/utils/locale.ts
-msgid "Slovenian"
-msgstr "Esloveno"
 
 #: src/dialogs/resume/index.tsx
 msgid "Slug"
@@ -4308,11 +4163,8 @@ msgstr "Espaciado (vertical)"
 msgid "Spanish"
 msgstr "Español"
 
-#: src/routes/_home/-sections/templates.tsx
-msgid "Split identity and evidence panes; keeps personality context beside hard verification."
-msgstr "Dividir paneles de identidad y pruebas; mantiene el contexto de la personalidad al lado de una verificación estricta."
-
 #: src/routes/dashboard/admin/users.tsx
+#: src/routes/dashboard/company/match.tsx
 msgid "Sponsorship"
 msgstr "Patrocinio"
 
@@ -4324,15 +4176,6 @@ msgstr "Se requiere patrocinio"
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Square"
 msgstr "Cuadrado"
-
-#: src/components/input/github-stars-button.tsx
-msgid "Star us on GitHub (opens in new tab)"
-msgstr "Danos una estrella en GitHub (abrir en una nueva pestaña)"
-
-#. placeholder {0}: starCount.toLocaleString()
-#: src/components/input/github-stars-button.tsx
-msgid "Star us on GitHub, currently {0} stars (opens in new tab)"
-msgstr "Danos una estrella en GitHub, actualmente {0} estrellas (abrir en una nueva pestaña)"
 
 #: src/dialogs/resume/index.tsx
 msgid "Start building your resume by giving it a name."
@@ -4358,14 +4201,6 @@ msgstr "Estado"
 #: src/hooks/use-form-blocker.tsx
 msgid "Stay"
 msgstr "Continuar"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Stop chasing. Companies reach out directly to candidates whose verified skills match their requirements."
-msgstr "Deja de perseguir. Las empresas se comunican directamente con candidatos cuyas habilidades verificadas coincidan con sus requisitos."
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Story arc"
-msgstr "Arco de la historia"
 
 #: src/components/input/rich-input.tsx
 msgid "Strike"
@@ -4420,10 +4255,6 @@ msgstr "Enviando..."
 msgid "Summary"
 msgstr "Resumen"
 
-#: src/utils/locale.ts
-msgid "Swedish"
-msgstr "Sueco"
-
 #: src/components/theme/toggle-button.tsx
 msgid "Switch to dark theme"
 msgstr "Cambiar a tema oscuro"
@@ -4465,10 +4296,6 @@ msgstr "Falló la sastrería"
 msgid "Tailoring your resume..."
 msgstr "Adaptar su currículum..."
 
-#: src/utils/locale.ts
-msgid "Tamil"
-msgstr "Tamil"
-
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Task Management App"
 msgstr "Aplicación de gestión de tareas"
@@ -4480,10 +4307,6 @@ msgstr "Jugador de equipo"
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Technical skills"
 msgstr "Habilidades técnicas"
-
-#: src/utils/locale.ts
-msgid "Telugu"
-msgstr "Telugu"
 
 #: src/utils/resume/section.tsx
 msgid "Template"
@@ -4501,10 +4324,6 @@ msgstr "Probar conexión"
 #: src/routes/builder/$resumeId/-sidebar/right/sections/design.tsx
 msgid "Text Color"
 msgstr "Color del texto"
-
-#: src/utils/locale.ts
-msgid "Thai"
-msgstr "Tailandés"
 
 #: src/routes/dashboard/settings/api-keys.tsx
 msgid "The API key has been deleted successfully."
@@ -4557,6 +4376,10 @@ msgstr "Se ha producido un problema al generar el DOCX, inténtelo de nuevo."
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
 msgid "There was a problem while generating the PDF, please try again in some time."
 msgstr "Ha habido un problema al generar el PDF, inténtalo de nuevo dentro de un rato."
+
+#: src/routes/_home/-sections/templates.tsx
+msgid "These are real exports from the builder. Each one puts your verified skills where a hiring manager looks first."
+msgstr ""
 
 #: src/components/ai/chat.tsx
 msgid "Thinking..."
@@ -4614,12 +4437,12 @@ msgid "This will generate a new API key to access the Skill Verdict API to allow
 msgstr "Esto generará una nueva clave API para acceder a la API de Skill Verdict y permitir que las máquinas interactúen con los datos de tu currículum."
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Tight vertical rhythm for mobile sharing — still readable when the viewport is narrow."
-msgstr "Ritmo vertical ajustado para compartir dispositivos móviles: aún legible cuando la ventana gráfica es estrecha."
+msgid "Tight spacing that still reads well on a phone."
+msgstr ""
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Timeline-forward narrative with milestones; good when your evidence has a clear before/after."
-msgstr "Narrativa de avance en el tiempo con hitos; Es bueno cuando tu evidencia tiene un antes/después claro."
+msgid "Timeline"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "Tip: Give your API key a name, corresponding to the purpose of the key, to help you identify it later."
@@ -4685,10 +4508,6 @@ msgstr "Haz un seguimiento de las visualizaciones y descargas de tu currículum"
 #: src/routes/auth/verify-email.tsx
 msgid "Try requesting a new verification link."
 msgstr "Intenta solicitar un nuevo enlace de verificación."
-
-#: src/utils/locale.ts
-msgid "Turkish"
-msgstr "Turco"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
 msgid "Turn on public sharing to track how many times your resume has been viewed or downloaded. Only you can see your resume's statistics."
@@ -4778,9 +4597,9 @@ msgstr "Escribe un comando o busca..."
 msgid "Typography"
 msgstr "Tipografía"
 
-#: src/utils/locale.ts
-msgid "Ukrainian"
-msgstr "Ucraniano"
+#: src/routes/dashboard/company/match.tsx
+msgid "UK status"
+msgstr ""
 
 #: src/routes/dashboard/verification/index.tsx
 msgid "Unable to load verification history right now."
@@ -4911,6 +4730,10 @@ msgstr "Actualiza tu contraseña"
 msgid "Updated"
 msgstr "Actualizado"
 
+#: src/routes/dashboard/company/match.tsx
+msgid "Updated within days"
+msgstr ""
+
 #: src/dialogs/auth/change-password.tsx
 msgid "Updating your password..."
 msgstr "Actualizando tu contraseña..."
@@ -4932,6 +4755,18 @@ msgstr "Sube las instrucciones de la evaluación para \"{0}\". El solicitante la
 msgid "Upload Document"
 msgstr "Subir documento"
 
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Upload your CV"
+msgstr ""
+
+#: src/routes/_home/-sections/hero.tsx
+msgid "Upload your CV and we turn it into a live page you own. Senior engineers check your skills through real work, so hiring teams can trust what they see and you may not need to interview again."
+msgstr ""
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Upload your CV, pick what you want checked, and do a real piece of work with a senior engineer. That's the whole process."
+msgstr ""
+
 #: src/routes/dashboard/admin/users.tsx
 msgid "Uploaded documents"
 msgstr "Documentos subidos"
@@ -4948,6 +4783,10 @@ msgstr "Subiendo..."
 msgid "URL"
 msgstr "URL"
 
+#: src/routes/dashboard/company/match.tsx
+msgid "USA status"
+msgstr ""
+
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 msgid "User ID"
 msgstr "ID de usuario"
@@ -4963,10 +4802,6 @@ msgstr "Usuario"
 #: src/routes/dashboard/admin/users.tsx
 msgid "Users"
 msgstr "Usuarios"
-
-#: src/utils/locale.ts
-msgid "Uzbek"
-msgstr "Uzbeko"
 
 #: src/components/input/rich-input.tsx
 msgid "Valid URLs must start with http:// or https://."
@@ -5057,27 +4892,15 @@ msgstr "Verificado por {0}"
 msgid "Verified experience"
 msgstr "Experiencia verificada"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Verified skill badges"
-msgstr "Insignias de habilidades verificadas"
-
 #: src/routes/_home/-sections/statistics.tsx
 msgid "Verified skills"
 msgstr "Habilidades verificadas"
-
-#: src/routes/_home/-sections/footer.tsx
-msgid "Verified skills, honest feedback, and passive discovery — a living profile built on evidence, not keywords."
-msgstr "Habilidades verificadas, comentarios honestos y descubrimiento pasivo: un perfil vivo basado en evidencia, no en palabras clave."
 
 #: src/routes/auth/verify-2fa-backup.tsx
 #: src/routes/auth/verify-2fa.tsx
 #: src/routes/dashboard/verification/index.tsx
 msgid "Verify"
 msgstr "Verificar"
-
-#: src/routes/_home/-sections/hero.tsx
-msgid "Verify my skills"
-msgstr "Verificar mis habilidades"
 
 #: src/routes/auth/verify-2fa-backup.tsx
 msgid "Verify with a Backup Code"
@@ -5108,10 +4931,6 @@ msgstr "Verificando contraseña..."
 msgid "Vetted candidate"
 msgstr "Candidato examinado"
 
-#: src/utils/locale.ts
-msgid "Vietnamese"
-msgstr "Vietnamita"
-
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "View"
 msgstr "Ver"
@@ -5121,6 +4940,7 @@ msgid "View details"
 msgstr "Ver detalles"
 
 #: src/routes/$username/$slug.tsx
+#: src/routes/dashboard/company/-components/candidate-card.tsx
 #: src/routes/dashboard/verification/index.tsx
 msgid "View profile"
 msgstr "Ver perfil"
@@ -5163,6 +4983,10 @@ msgstr "No pudimos verificar tu correo electrónico"
 msgid "We sent a verification link to your email address."
 msgstr "Hemos enviado un enlace de verificación a tu dirección de correo electrónico."
 
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "We turn it into your CV2.0 in seconds. It's a live page you own and can share anywhere."
+msgstr ""
+
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
 #: src/dialogs/resume/sections/education.tsx
@@ -5186,13 +5010,25 @@ msgstr "¿Cómo quieres renombrar esta sección?"
 msgid "When locked, the resume cannot be updated or deleted."
 msgstr "Cuando está bloqueado, el currículum no se puede actualizar ni eliminar."
 
+#: src/routes/_home/-sections/features.tsx
+msgid "When your verified skills match a role, the company reaches out to you."
+msgstr ""
+
 #: src/routes/_home/-sections/faq.tsx
-msgid "Who can see my submissions and results?"
-msgstr "¿Quién puede ver mis envíos y resultados?"
+msgid "Who can see my work and results?"
+msgstr ""
+
+#: src/routes/_home/-sections/templates.tsx
+msgid "Who you are on one side, the verified evidence on the other."
+msgstr ""
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Why candidates choose us"
-msgstr "Por qué los candidatos nos eligen"
+msgid "Why join Skill Verdict"
+msgstr ""
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Work authorization"
+msgstr ""
 
 #: src/routes/dashboard/-components/sidebar.tsx
 #: src/routes/dashboard/work-authorization/index.tsx
@@ -5213,8 +5049,16 @@ msgid "Yes"
 msgstr "Sí"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes. Add or remove skills any time, and request re-verification as you level up. Your profile is designed to evolve with your career."
-msgstr "Sí. Agregue o elimine habilidades en cualquier momento y solicite una nueva verificación a medida que sube de nivel. Su perfil está diseñado para evolucionar con su carrera."
+msgid "Yes. Add skills or ask for another review whenever you like. Your CV2.0 changes as your career does."
+msgstr ""
+
+#: src/routes/_home/-sections/faq.tsx
+msgid "Yes. Experienced engineers can apply to review candidates and get paid for each completed assessment."
+msgstr ""
+
+#: src/routes/_home/-sections/faq.tsx
+msgid "Yes. It's a live page you own. Share the link or QR code on job boards, LinkedIn, or in an email, and it always shows your latest verified skills."
+msgstr ""
 
 #: src/routes/dashboard/job-search/-components/job-utils.ts
 msgid "Yesterday"
@@ -5228,6 +5072,10 @@ msgstr "También puedes usar tu nombre de usuario para iniciar sesión."
 msgid "You can now use account recovery and other features that require a verified email address."
 msgstr "Ahora puedes usar la recuperación de cuenta y otras funciones que requieren una dirección de correo electrónico verificada."
 
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "You get a practical task, submit it, and talk it through with a senior reviewer."
+msgstr ""
+
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "You have no active cases."
 msgstr "No tienes casos activos."
@@ -5239,10 +5087,6 @@ msgstr "Tienes cambios sin guardar que se perderán."
 #: src/routes/auth/verify-email.tsx
 msgid "You must verify your email address before you can access Skill Verdict."
 msgstr "Debes verificar tu dirección de correo electrónico antes de poder acceder a Skill Verdict."
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "You pick the skills you want to endorse and a reviewer with relevant expertise. They assign a short, practical assessment, review your submission, and share actionable feedback. If you pass, the skill is added to your profile as a verified badge."
-msgstr "Usted elige las habilidades que desea respaldar y un revisor con experiencia relevante. Asignan una evaluación breve y práctica, revisan su envío y comparten comentarios prácticos. Si aprueba, la habilidad se agrega a su perfil como una insignia verificada."
 
 #: src/routes/auth/forgot-password.tsx
 msgid "You've got mail!"
@@ -5260,9 +5104,17 @@ msgstr "Tu cuenta está actualizada."
 msgid "Your API key has been copied to the clipboard."
 msgstr "Tu clave API se ha copiado al portapapeles."
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "Your career in order, milestone by milestone. Works well when your experience shows clear progression."
+msgstr ""
+
 #: src/routes/builder/$resumeId/index.tsx
 msgid "Your changes are saved automatically."
 msgstr "Tus cambios se guardan automáticamente."
+
+#: src/routes/_home/-sections/features.tsx
+msgid "Your CV2.0 also shows how you work: how you communicate, collaborate, and make decisions."
+msgstr ""
 
 #: src/routes/auth/verify-email.tsx
 msgid "Your email address is confirmed. You can continue using Skill Verdict."
@@ -5344,7 +5196,3 @@ msgstr "Acercar"
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Zoom out"
 msgstr "Alejar"
-
-#: src/utils/locale.ts
-msgid "Zulu"
-msgstr "Zulú"

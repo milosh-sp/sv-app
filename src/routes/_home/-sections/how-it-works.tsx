@@ -25,29 +25,29 @@ const getSteps = (): Step[] => [
     id: "profile",
     number: "01",
     icon: IdentificationCardIcon,
-    title: t`Build your profile`,
-    description: t`Connect your professional accounts and portfolio to instantly build a living, evidence-backed profile that showcases real experience.`,
+    title: t`Upload your CV`,
+    description: t`We turn it into your CV2.0 in seconds. It's a live page you own and can share anywhere.`,
   },
   {
     id: "prepare",
     number: "02",
     icon: CheckCircleIcon,
-    title: t`Pick skills to verify`,
-    description: t`Select the skills you want endorsed and choose a reviewer for a personalized, scenario-based assessment.`,
+    title: t`Choose what to verify`,
+    description: t`Pick the skills you want checked first and choose a reviewer. You can add more later.`,
   },
   {
     id: "verify",
     number: "03",
     icon: UserCircleCheckIcon,
-    title: t`Complete the assessment`,
-    description: t`Receive a practical assignment from your reviewer, submit your work, and get actionable feedback in a real conversation.`,
+    title: t`Do the work`,
+    description: t`You get a practical task, submit it, and talk it through with a senior reviewer.`,
   },
   {
     id: "verdict",
     number: "04",
     icon: SealCheckIcon,
-    title: t`Earn your verdict`,
-    description: t`Pass the review to earn a verified skill badge, boost your profile visibility, and let opportunities come to you.`,
+    title: t`Get your verdict`,
+    description: t`Pass, and the skill gets a verified badge on your CV2.0. You decide whether it shows.`,
   },
 ];
 
@@ -107,8 +107,8 @@ export function HowItWorks() {
 
         <p className="max-w-2xl leading-relaxed text-muted-foreground">
           <Trans>
-            Four simple steps to turn your claims into evidence. No keyword stuffing, no job-title theatre — just
-            practical assessments reviewed by domain experts.
+            Upload your CV, pick what you want checked, and do a real piece of work with a senior engineer. That's the
+            whole process.
           </Trans>
         </p>
       </motion.div>
@@ -126,7 +126,7 @@ export function HowItWorks() {
           className="px-6"
           render={
             <Link to="/dashboard">
-              <Trans>I am ready to start</Trans>
+              <Trans>Get started</Trans>
             </Link>
           }
         />
