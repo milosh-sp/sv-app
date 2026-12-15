@@ -97,8 +97,8 @@ msgid "+{0} more uploaded"
 msgstr "+{0} more uploaded"
 
 #: src/routes/_home/-sections/hero.tsx
-msgid "<0>Your skills, finally,</0><1>Proven. Not just claimed.</1>"
-msgstr "<0>Végre az Ön képességei</0><1>bizonyítottak. Nem csak azt állították.</1>"
+msgid "<0>Your CV, upgraded to CV2.0</0><1>Prove it once. Let companies come to you.</1>"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "1 month"
@@ -141,6 +141,10 @@ msgstr "Megerősítő linket küldtünk a jelenlegi e‑mail‑címedre. Kérjü
 msgid "A link to your resume has been copied to clipboard."
 msgstr "Az önéletrajzod linkjét a vágólapra másoltuk."
 
+#: src/routes/_home/-sections/footer.tsx
+msgid "A live CV2.0 with skills checked by senior engineers, so the right companies can find you."
+msgstr ""
+
 #: src/routes/auth/verify-email.tsx
 msgid "A new verification link has been sent to your email address."
 msgstr "Új ellenőrző linket küldtünk az e-mail-címedre."
@@ -148,10 +152,6 @@ msgstr "Új ellenőrző linket küldtünk az e-mail-címedre."
 #: src/routes/dashboard/settings/profile.tsx
 msgid "A new verification link has been sent to your email address. Please check your inbox to verify your account."
 msgstr "Új megerősítő linket küldtünk az e‑mail‑címedre. Kérjük, ellenőrizd a postafiókodat a fiókod hitelesítéséhez."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "A profile that reflects what you can actually do — verified by people who know what they're looking at, and built to travel with you wherever you go."
-msgstr "Egy profil, amely tükrözi, hogy valójában mire képes – olyan emberek ellenőrizték, akik tudják, mit néznek, és úgy készült, hogy bárhová is utazzon, veled utazzon."
 
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 #: src/routes/dashboard/admin/pending-verdicts.tsx
@@ -163,14 +163,19 @@ msgstr "A reason is required to override."
 msgid "A resume with this slug already exists."
 msgstr "Ezzel az azonosítóval már létezik önéletrajz."
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "A short summary up top, then verified skills down the middle. Good for readers who skim."
+msgstr ""
+
 #: src/routes/_home/-sections/features.tsx
-msgid "A unique QR code and public link make your profile shareable in person, online, and in recruiter searches."
-msgstr "Egy egyedi QR-kód és nyilvános link teszi profilját megoszthatóvá személyesen, online és a toborzókeresés során."
+msgid "A vetted profile you own. Companies hiring remotely can find you, and you can stop filling in application forms."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "A4"
 msgstr "A4"
 
+#: src/routes/dashboard/contact-requests.tsx
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Accept"
 msgstr ""
@@ -338,10 +343,6 @@ msgstr "Administration"
 msgid "Advanced Filters"
 msgstr "Speciális szűrők"
 
-#: src/utils/locale.ts
-msgid "Afrikaans"
-msgstr "afrikaans"
-
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "AI / ML"
 msgstr "AI / ML"
@@ -364,10 +365,6 @@ msgstr "AI review"
 #: src/dialogs/resume/ai-review.tsx
 msgid "AI review for {0}"
 msgstr "AI review for {0}"
-
-#: src/utils/locale.ts
-msgid "Albanian"
-msgstr "albán"
 
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Alex Smith"
@@ -394,10 +391,6 @@ msgstr "Nyilvános hozzáférés engedélyezése"
 msgid "Already have an account? <0/>"
 msgstr "Már van fiókja? <0/>"
 
-#: src/utils/locale.ts
-msgid "Amharic"
-msgstr "amhara"
-
 #: src/components/layout/error-screen.tsx
 #: src/components/layout/not-found-screen.tsx
 msgid "An error occurred while loading the page."
@@ -411,13 +404,17 @@ msgstr "Ismeretlen hiba történt az önéletrajz importálása közben."
 msgid "Analytical"
 msgstr "Elemző"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Anonymous, bias-free review"
-msgstr "Névtelen, elfogultságmentes felülvizsgálat"
-
 #: src/routes/dashboard/job-search/-components/search-filters.tsx
 msgid "Any level"
 msgstr "Bármilyen szint"
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Any sponsorship"
+msgstr ""
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Any status"
+msgstr ""
 
 #: src/routes/dashboard/job-search/-components/search-filters.tsx
 #: src/routes/dashboard/job-search/-components/search-filters.tsx
@@ -482,10 +479,6 @@ msgstr "Approved experience"
 #: src/routes/dashboard/admin/users.tsx
 msgid "Approved identity"
 msgstr "Approved identity"
-
-#: src/utils/locale.ts
-msgid "Arabic"
-msgstr "arab"
 
 #: src/routes/_home/-sections/templates.tsx
 msgid "Arc"
@@ -607,10 +600,6 @@ msgstr "AWS"
 msgid "AWS Certified Solutions Architect"
 msgstr "AWS Certified Solutions Architect"
 
-#: src/utils/locale.ts
-msgid "Azerbaijani"
-msgstr "azerbajdzsáni"
-
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 #: src/routes/dashboard/admin/pending-verdicts.tsx
@@ -648,8 +637,8 @@ msgid "Basics"
 msgstr "Alapadatok"
 
 #: src/routes/_home/-sections/footer.tsx
-msgid "Become a verifier"
-msgstr "Legyen hitelesítő"
+msgid "Become a reviewer"
+msgstr ""
 
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Before submitting verdicts, confirm that you agree to have your name displayed on verified skill badges."
@@ -658,10 +647,6 @@ msgstr ""
 #: src/routes/dashboard/job-search/-components/job-detail.tsx
 msgid "Benefits"
 msgstr "Előnyök"
-
-#: src/utils/locale.ts
-msgid "Bengali"
-msgstr "bangla"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/typography.tsx
 msgctxt "Body Text (paragraphs, lists, etc.)"
@@ -684,21 +669,13 @@ msgstr "Szegély vastagsága"
 msgid "BSc Software Engineering"
 msgstr "BSc Software Engineering"
 
-#: src/routes/_home/-sections/hero.tsx
-msgid "Build a living profile backed by real evidence. Get your skills endorsed by domain experts in short, practical reviews — and let opportunities come to you."
-msgstr "Építs egy élő profilt valós bizonyítékokkal alátámasztva. Szerezze meg tudását a domain szakértőitől rövid, gyakorlati áttekintések formájában – és engedje, hogy a lehetőségek jöjjenek Önhöz."
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Build your profile"
-msgstr "Készítse el profilját"
-
 #: src/components/command-palette/index.tsx
 msgid "Builder Command Palette"
 msgstr "Szerkesztő parancskereső"
 
-#: src/utils/locale.ts
-msgid "Bulgarian"
-msgstr "bolgár"
+#: src/routes/_home/-sections/hero.tsx
+msgid "Built for remote work"
+msgstr ""
 
 #: src/components/input/rich-input.tsx
 msgid "Bullet List"
@@ -710,8 +687,16 @@ msgid "Call link sent"
 msgstr "Call link sent"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Can I update my profile and re-verify skills later?"
-msgstr "Frissíthetem a profilomat, és később újra igazolhatom a tudásomat?"
+msgid "Can I add skills later?"
+msgstr ""
+
+#: src/routes/_home/-sections/faq.tsx
+msgid "Can I become a reviewer?"
+msgstr ""
+
+#: src/routes/_home/-sections/faq.tsx
+msgid "Can I use my CV2.0 anywhere?"
+msgstr ""
 
 #: src/dialogs/auth/enable-two-factor.tsx
 #: src/dialogs/resume/sections/award.tsx
@@ -782,10 +767,6 @@ msgstr ""
 msgid "Case accepted. Assessment instructions sent to the applicant."
 msgstr ""
 
-#: src/utils/locale.ts
-msgid "Catalan"
-msgstr "katalán"
-
 #: src/routes/dashboard/reviewer/-components/reviewer-context-panels.tsx
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Category"
@@ -829,14 +810,6 @@ msgstr "Ellenőrizd az e‑mailedet a jelszó visszaállításához szükséges 
 msgid "Check your inbox"
 msgstr "Ellenőrizd a beérkező leveleidet"
 
-#: src/utils/locale.ts
-msgid "Chinese (Simplified)"
-msgstr "kínai (egyszerűsített)"
-
-#: src/utils/locale.ts
-msgid "Chinese (Traditional)"
-msgstr "kínai (hagyományos)"
-
 #: src/routes/dashboard/verification/index.tsx
 msgid "Choose a verification method:"
 msgstr "Choose a verification method:"
@@ -844,6 +817,10 @@ msgstr "Choose a verification method:"
 #: src/routes/dashboard/verification/index.tsx
 msgid "Choose File"
 msgstr "Choose File"
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Choose what to verify"
+msgstr ""
 
 #: src/components/level/combobox.tsx
 msgid "Circle"
@@ -895,10 +872,6 @@ msgstr "Collapse"
 msgid "Columns"
 msgstr "Oszlopok"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Combine verified skills with research-backed personality insights so teams hire for both capability and fit."
-msgstr "Kombinálja az igazolt készségeket a kutatásokkal alátámasztott személyiségi betekintésekkel, hogy a csapatok mind képességek, mind pedig alkalmassági szempontok alapján alkalmazzanak."
-
 #: src/components/command-palette/index.tsx
 #: src/components/command-palette/index.tsx
 msgid "Command Palette"
@@ -916,21 +889,20 @@ msgstr "Közösség"
 msgid "Compact"
 msgstr "Kompakt"
 
-#: src/routes/_home/-sections/templates.tsx
-msgid "Compact signal row for endorsements and recency — less chrome, more \"what passed\"."
-msgstr "Compact signal row for endorsements and recency — less chrome, more \"what passed\"."
+#: src/routes/_home/-sections/faq.tsx
+msgid "Companies find you. When your verified skills match a role they're hiring for, they can contact you directly."
+msgstr ""
 
 #: src/dialogs/resume/sections/experience.tsx
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/-components/sidebar.tsx
+#: src/routes/dashboard/settings/profile.tsx
 msgid "Company"
 msgstr "Cég"
 
 #: src/routes/dashboard/contact-requests.tsx
 msgid "Company email shared after you accept"
 msgstr ""
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Complete the assessment"
-msgstr "Töltse ki az értékelést"
 
 #. placeholder {0}: item.reviewedBy.name
 #. placeholder {1}: item.reviewedBy.email
@@ -977,10 +949,6 @@ msgstr "Confirming..."
 #: src/routes/dashboard/settings/authentication/-components/social-provider.tsx
 msgid "Connect"
 msgstr "Csatlakozás"
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Connect your professional accounts and portfolio to instantly build a living, evidence-backed profile that showcases real experience."
-msgstr "Kapcsolja össze szakmai fiókjait és portfólióját, hogy azonnal létrehozhasson egy élő, bizonyítékokkal alátámasztott profilt, amely valódi tapasztalatokat mutat be."
 
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "Consent"
@@ -1270,20 +1238,12 @@ msgstr "Egyéni szekciók"
 msgid "CV / resume"
 msgstr "CV / resume"
 
-#: src/utils/locale.ts
-msgid "Czech"
-msgstr "cseh"
-
 #: src/components/command-palette/pages/navigation.tsx
 #: src/components/command-palette/pages/navigation.tsx
 #: src/routes/dashboard/-components/sidebar.tsx
 #: src/routes/dashboard/settings/danger-zone.tsx
 msgid "Danger Zone"
 msgstr "Veszélyes terület"
-
-#: src/utils/locale.ts
-msgid "Danish"
-msgstr "dán"
 
 #: src/components/user/dropdown-menu.tsx
 #: src/utils/theme.ts
@@ -1367,6 +1327,10 @@ msgstr "API kulcs törlése..."
 msgid "Deleting your resume..."
 msgstr "Önéletrajz törlése..."
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "Dense"
+msgstr ""
+
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
 #: src/dialogs/resume/sections/education.tsx
@@ -1430,6 +1394,14 @@ msgstr "Display username"
 msgid "Displays the mobile sidebar."
 msgstr "Megjeleníti a mobil oldalsávot."
 
+#: src/routes/_home/-sections/faq.tsx
+msgid "Do companies find me, or do I have to apply?"
+msgstr ""
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Do the work"
+msgstr ""
+
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Docker"
 msgstr "Docker"
@@ -1443,10 +1415,6 @@ msgstr "Document"
 #: src/routes/dashboard/admin/identity.tsx
 msgid "Documents"
 msgstr "Documents"
-
-#: src/routes/_home/-sections/hero.tsx
-msgid "Don't chase. Attract."
-msgstr "Ne üldözz. Vonz."
 
 #: src/routes/auth/login.tsx
 msgid "Don't have an account? <0/>"
@@ -1521,10 +1489,6 @@ msgstr "Duplikáld az önéletrajzodat, hogy egy új, az eredetivel megegyező p
 msgid "Duplicating your resume..."
 msgstr "Önéletrajz duplikálása..."
 
-#: src/utils/locale.ts
-msgid "Dutch"
-msgstr "holland"
-
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "E-commerce Platform"
 msgstr "E-kereskedelmi platform"
@@ -1552,14 +1516,6 @@ msgstr "e.g. Skilled Worker"
 #: src/routes/dashboard/admin/ai.tsx
 msgid "e.g., gpt-4, claude-3-opus, gemini-pro"
 msgstr "pl.: gpt-4, claude-3-opus, gemini-pro"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Earn peer-endorsed badges from domain experts — turn claims into evidence employers can trust at a glance."
-msgstr "Szerezzen szakértők által jóváhagyott jelvényeket a domain szakértőitől – a követeléseket egy pillantással bizonyítékokká alakítsa, amelyekben a munkáltatók megbízhatnak."
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Earn your verdict"
-msgstr "Nyerd meg az ítéletedet"
 
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "Edit reviewer profile"
@@ -1622,13 +1578,13 @@ msgstr "Jelszóvédelem engedélyezése..."
 msgid "Enabling two-factor authentication..."
 msgstr "Kétlépcsős hitelesítés engedélyezése..."
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "Endorsements and dates in one compact row, with little decoration."
+msgstr ""
+
 #: src/utils/locale.ts
 msgid "English"
 msgstr "Angol"
-
-#: src/utils/locale.ts
-msgid "English (United Kingdom)"
-msgstr "Angol (Egyesült Királyság)"
 
 #: src/routes/dashboard/admin/ai.tsx
 #: src/routes/dashboard/admin/job-search.tsx
@@ -1663,9 +1619,13 @@ msgstr "Add meg a jelszavadat a kétlépcsős hitelesítés beállításának me
 msgid "Enter your password to disable two-factor authentication. Your account will be less secure without 2FA enabled."
 msgstr "Add meg a jelszavadat a kétlépcsős hitelesítés kikapcsolásához. A fiókod kevésbé lesz biztonságos 2FA nélkül."
 
+#: src/routes/dashboard/company/match.tsx
+msgid "EU status"
+msgstr ""
+
 #: src/routes/_home/-sections/features.tsx
-msgid "Every assessment comes with actionable feedback, so you level up even when you're already getting hired."
-msgstr "Minden értékeléshez gyakorlati visszajelzés tartozik, így még akkor is feljebb léphet, ha már felvesznek."
+msgid "Every review comes with notes from the reviewer, whether you pass or not."
+msgstr ""
 
 #: src/routes/dashboard/job-search/-components/use-job-search.ts
 msgid "Exclude {value}"
@@ -1819,6 +1779,10 @@ msgstr "Kedvencek"
 msgid "Features"
 msgstr "Funkciók"
 
+#: src/routes/_home/-sections/features.tsx
+msgid "Feedback you can use"
+msgstr ""
+
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "File must be 5 MB or smaller."
 msgstr ""
@@ -1878,10 +1842,6 @@ msgstr ""
 msgid "Find matches"
 msgstr "Találj egyezéseket"
 
-#: src/utils/locale.ts
-msgid "Finnish"
-msgstr "finn"
-
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "First name"
 msgstr ""
@@ -1933,10 +1893,6 @@ msgctxt "Page Format (A4, Letter or Free-Form)"
 msgid "Format"
 msgstr "Formátum"
 
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Four simple steps to turn your claims into evidence. No keyword stuffing, no job-title theatre — just practical assessments reviewed by domain experts."
-msgstr "Négy egyszerű lépés, amellyel állításait bizonyítékokká alakíthatja. Nincs kulcsszótömés, nincs munkakör – csak gyakorlati értékelések, amelyeket a terület szakértői értékeltek."
-
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Free-Form"
 msgstr "Szabad forma"
@@ -1948,14 +1904,6 @@ msgstr "Freelancer Link"
 #: src/routes/dashboard/verification/index.tsx
 msgid "Freelancer Profile Link"
 msgstr "Freelancer Profile Link"
-
-#: src/utils/locale.ts
-msgid "French"
-msgstr "francia"
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "Frequently Asked Questions"
-msgstr "Gyakran Ismételt Kérdések"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/layout/pages.tsx
 msgid "Full Width"
@@ -1985,9 +1933,29 @@ msgstr "Német"
 msgid "Get AI feedback on what is strong in this resume and what should be improved."
 msgstr "Get AI feedback on what is strong in this resume and what should be improved."
 
+#: src/routes/_home/-sections/features.tsx
+msgid "Get found instead of applying"
+msgstr ""
+
+#: src/routes/_home/-sections/hero.tsx
+msgid "Get hired"
+msgstr ""
+
+#: src/routes/_home/-sections/features.tsx
+msgid "Get interviewed once"
+msgstr ""
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Get started"
+msgstr ""
+
 #: src/routes/_home/-sections/footer.tsx
 msgid "Get verified"
 msgstr "Szerezzen igazolást"
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Get your verdict"
+msgstr ""
 
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Give consent"
@@ -2017,21 +1985,9 @@ msgstr "Google Professional Cloud Architect"
 msgid "Grade"
 msgstr "Osztályzat"
 
-#: src/utils/locale.ts
-msgid "Greek"
-msgstr "görög"
-
 #: src/routes/dashboard/resumes/index.tsx
 msgid "Grid"
 msgstr "Rács"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Grouped capabilities with micro-labels — shows breadth without a wall of bullet points."
-msgstr "A mikrocímkékkel csoportosított képességek – felsoroláspontok fala nélkül mutatják meg a szélességet."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Growth-focused feedback"
-msgstr "Növekedés-központú visszajelzés"
 
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Harvard University"
@@ -2070,10 +2026,6 @@ msgstr "Címsor 6"
 msgid "Headline"
 msgstr "Főcím"
 
-#: src/utils/locale.ts
-msgid "Hebrew"
-msgstr "héber"
-
 #: src/routes/dashboard/settings/preferences.tsx
 msgid "Help translate the app to your language"
 msgstr "Segíts lefordítani az alkalmazást a saját nyelvedre"
@@ -2085,10 +2037,6 @@ msgstr "Itt különböző szakmákhoz és személyiségekhez illeszkedő önéle
 #: src/dialogs/api-key/create.tsx
 msgid "Here's your new API key"
 msgstr "Íme az új API kulcsod"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Hero statement up top, verified skills as the spine — built for reviewers who scan in seconds."
-msgstr "Hős nyilatkozat a tetején, igazolt képességek, mint a gerinc – olyan értékelők számára készült, akik másodpercek alatt beolvasnak."
 
 #: src/components/level/combobox.tsx
 #: src/dialogs/resume/sections/language.tsx
@@ -2116,10 +2064,6 @@ msgstr "Hide details"
 msgid "Highlight"
 msgstr "Kiemelés"
 
-#: src/utils/locale.ts
-msgid "Hindi"
-msgstr "hindi"
-
 #: src/routes/dashboard/admin/experience-queue.tsx
 #: src/routes/dashboard/admin/identity.tsx
 #: src/routes/dashboard/admin/pending-verdicts.tsx
@@ -2136,18 +2080,14 @@ msgstr "Kezdőlap"
 msgid "How do I use the API?"
 msgstr "Hogyan használom az API‑t?"
 
-#: src/routes/_home/-sections/faq.tsx
-msgid "How does skill verification work?"
-msgstr "Hogyan működik a képességek ellenőrzése?"
-
 #: src/routes/_home/-sections/footer.tsx
 #: src/routes/_home/-sections/how-it-works.tsx
 msgid "How it works"
 msgstr "Hogyan működik"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "How long does a verification take?"
-msgstr "Mennyi ideig tart az ellenőrzés?"
+msgid "How long does verification take?"
+msgstr ""
 
 #: src/routes/dashboard/verification/index.tsx
 msgid "https://github.com/you/your-solution"
@@ -2156,14 +2096,6 @@ msgstr ""
 #: src/routes/dashboard/verification/index.tsx
 msgid "https://www.upwork.com/freelancers/~..."
 msgstr "https://www.upwork.com/freelancers/~..."
-
-#: src/utils/locale.ts
-msgid "Hungarian"
-msgstr "magyar"
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "I am ready to start"
-msgstr "Készen állok a kezdésre"
 
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "I consent to sharing my work authorization details with employers for matching."
@@ -2242,10 +2174,6 @@ msgstr "Importálás..."
 msgid "Include Keywords"
 msgstr "Beleértve a kulcsszavakat"
 
-#: src/utils/locale.ts
-msgid "Indonesian"
-msgstr "indonéz"
-
 #: src/components/input/rich-input.tsx
 msgid "Inline Code"
 msgstr "Sorközi kód"
@@ -2268,8 +2196,8 @@ msgid "Intern"
 msgstr "Gyakornok"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Is the review really unbiased?"
-msgstr "Valóban elfogulatlan a felülvizsgálat?"
+msgid "Is the review fair?"
+msgstr ""
 
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 msgid "Issue"
@@ -2283,17 +2211,9 @@ msgstr "Issue date"
 msgid "Issuer"
 msgstr "Kiállító"
 
-#: src/utils/locale.ts
-msgid "Italian"
-msgstr "olasz"
-
 #: src/components/input/rich-input.tsx
 msgid "Italic"
 msgstr "Dőlt"
-
-#: src/utils/locale.ts
-msgid "Japanese"
-msgstr "japán"
 
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "JavaScript"
@@ -2321,26 +2241,18 @@ msgstr "Job search has not been configured yet. Contact an administrator to set 
 msgid "Job Search Not Available"
 msgstr "Job Search Not Available"
 
+#: src/routes/_home/-sections/features.tsx
+msgid "Judged on the work"
+msgstr ""
+
 #: src/components/input/rich-input.tsx
 msgid "Justify Align"
 msgstr "Sorkizárt igazítás"
-
-#: src/utils/locale.ts
-msgid "Kannada"
-msgstr "kannada"
 
 #: src/dialogs/resume/sections/interest.tsx
 #: src/dialogs/resume/sections/skill.tsx
 msgid "Keywords"
 msgstr "Kulcsszavak"
-
-#: src/utils/locale.ts
-msgid "Khmer"
-msgstr "khmer"
-
-#: src/utils/locale.ts
-msgid "Korean"
-msgstr "koreai"
 
 #: src/components/input/url-input.tsx
 msgid "Label"
@@ -2404,17 +2316,9 @@ msgstr "Utoljára megtekintve ekkor: {0}"
 msgid "Latest CV / resume"
 msgstr "Latest CV / resume"
 
-#: src/utils/locale.ts
-msgid "Latvian"
-msgstr "lett"
-
 #: src/utils/resume/section.tsx
 msgid "Layout"
 msgstr "Elrendezés"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Layouts for evidence, not decoration"
-msgstr "Elrendezések bizonyítéknak, nem dekorációnak"
 
 #: src/hooks/use-form-blocker.tsx
 msgid "Leave"
@@ -2482,10 +2386,6 @@ msgstr "{providerName} fiókod összekapcsolása..."
 msgid "List"
 msgstr "Lista"
 
-#: src/utils/locale.ts
-msgid "Lithuanian"
-msgstr "litván"
-
 #: src/components/ui/spinner.tsx
 msgid "Loading"
 msgstr "Terhelés"
@@ -2503,6 +2403,7 @@ msgid "Loading pending verdicts..."
 msgstr "Loading pending verdicts..."
 
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
+#: src/routes/dashboard/company/-components/candidate-resume-preview.tsx
 msgid "Loading preview…"
 msgstr "Loading preview…"
 
@@ -2588,21 +2489,9 @@ msgstr "Fő navigáció"
 msgid "Make at least one resume public to control the timeline on your public CV."
 msgstr "Make at least one resume public to control the timeline on your public CV."
 
-#: src/utils/locale.ts
-msgid "Malay"
-msgstr "maláj"
-
-#: src/utils/locale.ts
-msgid "Malayalam"
-msgstr "malajálam"
-
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "Manage profile"
 msgstr ""
-
-#: src/utils/locale.ts
-msgid "Marathi"
-msgstr "maráthi"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/page.tsx
 msgid "Margin (Horizontal)"
@@ -2652,9 +2541,13 @@ msgstr "További építői műveletek"
 msgid "More than 3 years"
 msgstr "Több mint 3 éve"
 
+#: src/routes/_home/-sections/features.tsx
+msgid "More than a skill list"
+msgstr ""
+
 #: src/routes/_home/-sections/faq.tsx
-msgid "Most verifications wrap up in 1–3 days depending on the skill and reviewer availability — no weeks of waiting around."
-msgstr "A legtöbb ellenőrzés 1-3 nap alatt lezajlik, a szakértelemtől és a bíráló elérhetőségétől függően – nincs hetek várakozás."
+msgid "Most reviews take 1 to 3 days, depending on the skill and when a reviewer is free."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-sidebar/left/shared/section-item.tsx
 msgid "Move to"
@@ -2693,10 +2586,6 @@ msgstr ""
 #: src/routes/dashboard/admin/users.tsx
 msgid "Name, email, or @username…"
 msgstr "Name, email, or @username…"
-
-#: src/utils/locale.ts
-msgid "Nepali"
-msgstr "nepáli"
 
 #: src/dialogs/resume/sections/profile.tsx
 msgid "Network"
@@ -2884,8 +2773,8 @@ msgid "No matching types."
 msgstr ""
 
 #: src/routes/dashboard/company/match.tsx
-msgid "No matching vetted candidates found. Try adjusting the job description."
-msgstr "Nem található egyező ellenőrzött jelölt. Próbálja módosítani a munkaköri leírást."
+msgid "No matching vetted candidates found. Try a different job description or work authorization filter."
+msgstr ""
 
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "No profile"
@@ -2973,10 +2862,6 @@ msgstr "Node.js"
 msgid "Northline"
 msgstr "Északi vonal"
 
-#: src/utils/locale.ts
-msgid "Norwegian"
-msgstr "norvég"
-
 #: src/routes/dashboard/admin/users.tsx
 #: src/routes/dashboard/admin/users.tsx
 msgid "Note"
@@ -2987,14 +2872,14 @@ msgstr "Note"
 msgid "Notes"
 msgstr "Jegyzetek"
 
-#: src/utils/locale.ts
-msgid "Odia"
-msgstr "odija"
-
 #. placeholder {0}: formatDefaultDate(item.reviewedAt)
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 msgid "on {0}"
+msgstr ""
+
+#: src/routes/_home/-sections/features.tsx
+msgid "One link, always current"
 msgstr ""
 
 #: src/routes/dashboard/work-authorization/index.tsx
@@ -3010,8 +2895,8 @@ msgid "Only PDF, JPG, JPEG, PNG, and ZIP files are allowed."
 msgstr ""
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Only your assigned reviewer sees the assignments you submit. On your public profile, you decide which verified skills to display — everything else stays private."
-msgstr "Csak az Ön által kijelölt értékelő látja az Ön által beküldött feladatokat. Nyilvános profiljában Ön döntheti el, hogy mely igazolt képességeket jelenítse meg – minden más privát marad."
+msgid "Only your assigned reviewer sees what you submit. You choose which verified skills appear on your public CV2.0."
+msgstr ""
 
 #: src/routes/dashboard/resumes/-components/menus/context-menu.tsx
 #: src/routes/dashboard/resumes/-components/menus/dropdown-menu.tsx
@@ -3066,6 +2951,10 @@ msgstr "Összefoglaló, tapasztalat és készségek optimalizálása a {0} szám
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 msgid "Optional notes for the applicant..."
 msgstr "Optional notes for the applicant..."
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Optional. A filter only includes candidates who agreed to share work authorization."
+msgstr ""
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/sharing.tsx
 msgid "Optionally, set a password so that only people with the password can view your resume through the link."
@@ -3173,12 +3062,8 @@ msgid "Pass"
 msgstr ""
 
 #: src/routes/_home/-sections/how-it-works.tsx
-msgid "Pass the review to earn a verified skill badge, boost your profile visibility, and let opportunities come to you."
-msgstr "Tegye át a felülvizsgálatot, és szerezzen igazolt készségjelvényt, javítsa profilja láthatóságát, és hagyja, hogy a lehetőségek eljussanak Önhöz."
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Passive discovery"
-msgstr "Passzív felfedezés"
+msgid "Pass, and the skill gets a verified badge on your CV2.0. You decide whether it shows."
+msgstr ""
 
 #: src/dialogs/auth/disable-two-factor.tsx
 #: src/dialogs/auth/enable-two-factor.tsx
@@ -3205,6 +3090,7 @@ msgstr "A jelszóvédelem be lett kapcsolva."
 msgid "Paste a job description to find closely matching vetted candidates…"
 msgstr "Illesszen be egy munkaköri leírást, hogy szorosan egyező, ellenőrzött jelölteket találjon…"
 
+#: src/routes/dashboard/-components/contact-status.tsx
 #: src/routes/dashboard/admin/users.tsx
 #: src/routes/dashboard/settings/profile.tsx
 msgid "Pending"
@@ -3229,17 +3115,9 @@ msgstr "Pending verification"
 msgid "Period"
 msgstr "Időszak"
 
-#: src/utils/locale.ts
-msgid "Persian"
-msgstr "perzsa"
-
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Personality"
 msgstr "Személyiség"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Personality & culture fit"
-msgstr "A személyiség és a kultúra illeszkedik"
 
 #: src/dialogs/resume/sections/reference.tsx
 #: src/routes/builder/$resumeId/-sidebar/left/sections/basics.tsx
@@ -3247,16 +3125,16 @@ msgid "Phone"
 msgstr "Telefonszám"
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Pick a presentation that puts verification and outcomes first. Each card shows a real export layout from the builder — same document you share, with structure tuned for how people actually skim proof."
-msgstr "Válasszon egy prezentációt, amely az ellenőrzést és az eredményeket helyezi előtérbe. Mindegyik kártya valódi exportálási elrendezést mutat a Builderből – ugyanazt a dokumentumot, amelyet Ön is megoszt, és a szerkezetet úgy hangolják, hogy az emberek ténylegesen átfutják a bizonyítékot."
+msgid "Pick a layout for your CV2.0"
+msgstr ""
 
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "Pick a region to fill in your authorization details. Statuses already filled are shown next to each region."
 msgstr "Pick a region to fill in your authorization details. Statuses already filled are shown next to each region."
 
 #: src/routes/_home/-sections/how-it-works.tsx
-msgid "Pick skills to verify"
-msgstr "Válasszon készségeket az ellenőrzéshez"
+msgid "Pick the skills you want checked first and choose a reviewer. You can add more later."
+msgstr ""
 
 #: src/utils/resume/section.tsx
 msgid "Picture"
@@ -3299,21 +3177,9 @@ msgstr "Please wait for AI availability to finish loading, then try again."
 msgid "Please wait while your PDF is being generated..."
 msgstr "Kérjük, várj, amíg a PDF elkészül..."
 
-#: src/utils/locale.ts
-msgid "Polish"
-msgstr "lengyel"
-
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Portrait"
 msgstr "Álló"
-
-#: src/utils/locale.ts
-msgid "Portuguese (Brazil)"
-msgstr "portugál (Brazília)"
-
-#: src/utils/locale.ts
-msgid "Portuguese (Portugal)"
-msgstr "portugál (Portugália)"
 
 #: src/dialogs/resume/sections/experience.tsx
 #: src/dialogs/resume/sections/experience.tsx
@@ -3439,6 +3305,10 @@ msgstr ""
 msgid "Protect your resume from unauthorized access with a password"
 msgstr "Védd az önéletrajzodat a jogosulatlan hozzáféréstől jelszóval"
 
+#: src/routes/_home/-sections/features.tsx
+msgid "Prove what you can do one time. The badge stays on your CV2.0, so you don't repeat the same technical screen for every company."
+msgstr ""
+
 #: src/routes/dashboard/verification/index.tsx
 msgid "Provide a file or solution URL."
 msgstr ""
@@ -3476,6 +3346,10 @@ msgstr "Impulzus"
 msgid "Python/Django dashboard with interactive visualizations"
 msgstr "Python/Django irányítópult interaktív vizualizációkkal"
 
+#: src/routes/_home/-sections/faq.tsx
+msgid "Questions candidates ask"
+msgstr ""
+
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "Queue"
 msgstr ""
@@ -3500,10 +3374,6 @@ msgstr "React Native mobilalkalmazás valós idejű szinkronizálással"
 #: src/routes/dashboard/admin/-components/reviewer-profile-panel.tsx
 msgid "Ready"
 msgstr ""
-
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Receive a practical assignment from your reviewer, submit your work, and get actionable feedback in a real conversation."
-msgstr "Gyakorlati feladatot kap a lektorától, küldje be munkáját, és valódi beszélgetésben kaphat hasznos visszajelzést."
 
 #: src/routes/dashboard/admin/users.tsx
 msgid "Recent sessions"
@@ -3547,6 +3417,10 @@ msgstr "Regenerate review"
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "Region"
 msgstr "Region"
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Regions"
+msgstr ""
 
 #: src/routes/dashboard/admin/users.tsx
 msgid "Rejected/issue"
@@ -3662,6 +3536,7 @@ msgstr "Jelszó visszaállítása..."
 msgid "Resolved"
 msgstr ""
 
+#: src/routes/dashboard/company/-components/candidate-resume-preview.tsx
 #: src/routes/dashboard/work-authorization/index.tsx
 msgid "Resume"
 msgstr "Resume"
@@ -3775,13 +3650,13 @@ msgstr ""
 msgid "Reviewers"
 msgstr ""
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Reviewers don't see who they're assessing, so your skills are judged on their merit — not your background."
-msgstr "A bírálók nem látják, hogy kit értékelnek, így a képességeidet az érdemeik alapján ítélik meg, nem pedig a háttered alapján."
-
 #: src/routes/_home/-sections/faq.tsx
-msgid "Reviewers evaluate your submission without seeing your name, employer, or background. If you're ever unhappy with an outcome, you can request a second opinion from a different reviewer."
-msgstr "A véleményezők úgy értékelik a beadványát, hogy nem látják az Ön nevét, munkáltatóját vagy hátterét. Ha valaha is elégedetlen egy eredménnyel, kérhet egy másik véleményt egy másik értékelőtől."
+msgid "Reviewers assess your work without seeing your name, employer, or background. If you think a result is wrong, contact us and we'll look into it."
+msgstr ""
+
+#: src/routes/_home/-sections/features.tsx
+msgid "Reviewers don't see your name, background, or where you live. They only see what you submitted."
+msgstr ""
 
 #: src/components/input/rich-input.tsx
 msgid "Right Align"
@@ -3803,10 +3678,6 @@ msgstr "Szerepkör-előmenetel"
 #: src/routes/dashboard/admin/users.tsx
 msgid "Role updated"
 msgstr "Role updated"
-
-#: src/utils/locale.ts
-msgid "Romanian"
-msgstr "Román"
 
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Rotation"
@@ -4014,10 +3885,6 @@ msgstr "Select sponsorship requirement"
 msgid "Select status"
 msgstr "Select status"
 
-#: src/routes/_home/-sections/how-it-works.tsx
-msgid "Select the skills you want endorsed and choose a reviewer for a personalized, scenario-based assessment."
-msgstr "Válassza ki a támogatni kívánt készségeket, és válasszon egy értékelőt a személyre szabott, forgatókönyv-alapú értékeléshez."
-
 #: src/components/ui/combobox.tsx
 msgid "Select..."
 msgstr "Kiválasztás..."
@@ -4050,10 +3917,6 @@ msgstr "Senior Full Stack fejlesztő"
 msgid "Separator"
 msgstr "Elválasztó"
 
-#: src/utils/locale.ts
-msgid "Serbian"
-msgstr "szerb"
-
 #: src/routes/dashboard/admin/users.tsx
 msgid "Session summary"
 msgstr "Session summary"
@@ -4085,8 +3948,8 @@ msgid "Shadow Width"
 msgstr "Árnyék vastagsága"
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Share anywhere, instantly"
-msgstr "Oszd meg bárhol, azonnal"
+msgid "Share a link or QR code on job boards, LinkedIn, or in an email. It always shows your latest verified skills, so there's no old PDF to keep updating."
+msgstr ""
 
 #: src/utils/resume/section.tsx
 msgid "Sharing"
@@ -4165,10 +4028,6 @@ msgstr "Jelentkezz be a fiókodba, majd kérj új ellenőrző e-mailt."
 #: src/routes/auth/register.tsx
 msgid "Sign up"
 msgstr "Regisztráció"
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Signal density"
-msgstr "Jelsűrűség"
 
 #: src/routes/auth/-components/social-auth.tsx
 #: src/routes/auth/-components/social-auth.tsx
@@ -4253,6 +4112,10 @@ msgstr ""
 msgid "Skills"
 msgstr "Készségek"
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "Skills grouped by area with small labels, so your range shows without a long bullet list."
+msgstr ""
+
 #: src/routes/dashboard/job-search/-components/tailor-dialog.tsx
 msgid "Skip"
 msgstr "Skip"
@@ -4260,14 +4123,6 @@ msgstr "Skip"
 #: src/routes/_home/route.tsx
 msgid "Skip to main content"
 msgstr "Ugrás a fő tartalomra"
-
-#: src/utils/locale.ts
-msgid "Slovak"
-msgstr "szlovák"
-
-#: src/utils/locale.ts
-msgid "Slovenian"
-msgstr "Slovenian"
 
 #: src/dialogs/resume/index.tsx
 msgid "Slug"
@@ -4308,11 +4163,8 @@ msgstr "Térköz (függőleges)"
 msgid "Spanish"
 msgstr "spanyol"
 
-#: src/routes/_home/-sections/templates.tsx
-msgid "Split identity and evidence panes; keeps personality context beside hard verification."
-msgstr "Osztott személyazonossági és bizonyítéktáblák; a kemény ellenőrzés mellett megtartja a személyiség kontextusát."
-
 #: src/routes/dashboard/admin/users.tsx
+#: src/routes/dashboard/company/match.tsx
 msgid "Sponsorship"
 msgstr "Sponsorship"
 
@@ -4324,15 +4176,6 @@ msgstr "Sponsorship required"
 #: src/routes/builder/$resumeId/-sidebar/left/sections/picture.tsx
 msgid "Square"
 msgstr "Négyzet"
-
-#: src/components/input/github-stars-button.tsx
-msgid "Star us on GitHub (opens in new tab)"
-msgstr "Adj csillagot nekünk GitHubon (új lapon nyílik meg)"
-
-#. placeholder {0}: starCount.toLocaleString()
-#: src/components/input/github-stars-button.tsx
-msgid "Star us on GitHub, currently {0} stars (opens in new tab)"
-msgstr "Adj csillagot nekünk GitHubon, jelenleg {0} csillag (új lapon nyílik meg)"
 
 #: src/dialogs/resume/index.tsx
 msgid "Start building your resume by giving it a name."
@@ -4358,14 +4201,6 @@ msgstr "Status"
 #: src/hooks/use-form-blocker.tsx
 msgid "Stay"
 msgstr "Maradás"
-
-#: src/routes/_home/-sections/features.tsx
-msgid "Stop chasing. Companies reach out directly to candidates whose verified skills match their requirements."
-msgstr "Hagyd abba az üldözést. A vállalatok közvetlenül megkeresik azokat a jelölteket, akiknek igazolt készségei megfelelnek a követelményeknek."
-
-#: src/routes/_home/-sections/templates.tsx
-msgid "Story arc"
-msgstr "Történetív"
 
 #: src/components/input/rich-input.tsx
 msgid "Strike"
@@ -4420,10 +4255,6 @@ msgstr "Submitting..."
 msgid "Summary"
 msgstr "Összegzés"
 
-#: src/utils/locale.ts
-msgid "Swedish"
-msgstr "svéd"
-
 #: src/components/theme/toggle-button.tsx
 msgid "Switch to dark theme"
 msgstr "Váltás sötét témára"
@@ -4465,10 +4296,6 @@ msgstr "A szabás nem sikerült"
 msgid "Tailoring your resume..."
 msgstr "Az önéletrajz testre szabása..."
 
-#: src/utils/locale.ts
-msgid "Tamil"
-msgstr "tamil"
-
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Task Management App"
 msgstr "Feladatkezelő alkalmazás"
@@ -4480,10 +4307,6 @@ msgstr "Csapatjátékos"
 #: src/routes/_home/-sections/hero-visual.tsx
 msgid "Technical skills"
 msgstr "Technikai készségek"
-
-#: src/utils/locale.ts
-msgid "Telugu"
-msgstr "telugu"
 
 #: src/utils/resume/section.tsx
 msgid "Template"
@@ -4501,10 +4324,6 @@ msgstr "Test connection"
 #: src/routes/builder/$resumeId/-sidebar/right/sections/design.tsx
 msgid "Text Color"
 msgstr "Szövegszín"
-
-#: src/utils/locale.ts
-msgid "Thai"
-msgstr "thai"
 
 #: src/routes/dashboard/settings/api-keys.tsx
 msgid "The API key has been deleted successfully."
@@ -4557,6 +4376,10 @@ msgstr "A DOCX generálása során probléma merült fel, kérjük, próbálja m
 #: src/routes/builder/$resumeId/-sidebar/right/sections/export.tsx
 msgid "There was a problem while generating the PDF, please try again in some time."
 msgstr "Hiba történt a PDF generálása közben, kérjük, próbáld meg később újra."
+
+#: src/routes/_home/-sections/templates.tsx
+msgid "These are real exports from the builder. Each one puts your verified skills where a hiring manager looks first."
+msgstr ""
 
 #: src/components/ai/chat.tsx
 msgid "Thinking..."
@@ -4614,12 +4437,12 @@ msgid "This will generate a new API key to access the Skill Verdict API to allow
 msgstr "Ez egy új API kulcsot hoz létre a Skill Verdict API eléréséhez, lehetővé téve, hogy gépek az önéletrajz adataiddal dolgozzanak."
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Tight vertical rhythm for mobile sharing — still readable when the viewport is narrow."
-msgstr "Szoros függőleges ritmus a mobil megosztáshoz – még mindig olvasható, ha a nézet szűk."
+msgid "Tight spacing that still reads well on a phone."
+msgstr ""
 
 #: src/routes/_home/-sections/templates.tsx
-msgid "Timeline-forward narrative with milestones; good when your evidence has a clear before/after."
-msgstr "Idővonal-előre narratíva mérföldkövekkel; jó, ha a bizonyítékodnak egyértelmű előtte/utána van."
+msgid "Timeline"
+msgstr ""
 
 #: src/dialogs/api-key/create.tsx
 msgid "Tip: Give your API key a name, corresponding to the purpose of the key, to help you identify it later."
@@ -4685,10 +4508,6 @@ msgstr "Kövesd nyomon az önéletrajzod megtekintéseinek és letöltéseinek s
 #: src/routes/auth/verify-email.tsx
 msgid "Try requesting a new verification link."
 msgstr "Próbálj meg új ellenőrző linket kérni."
-
-#: src/utils/locale.ts
-msgid "Turkish"
-msgstr "török"
 
 #: src/routes/builder/$resumeId/-sidebar/right/sections/statistics.tsx
 msgid "Turn on public sharing to track how many times your resume has been viewed or downloaded. Only you can see your resume's statistics."
@@ -4778,9 +4597,9 @@ msgstr "Írj be egy parancsot vagy keress..."
 msgid "Typography"
 msgstr "Tipográfia"
 
-#: src/utils/locale.ts
-msgid "Ukrainian"
-msgstr "ukrán"
+#: src/routes/dashboard/company/match.tsx
+msgid "UK status"
+msgstr ""
 
 #: src/routes/dashboard/verification/index.tsx
 msgid "Unable to load verification history right now."
@@ -4911,6 +4730,10 @@ msgstr "Jelszó frissítése"
 msgid "Updated"
 msgstr "Updated"
 
+#: src/routes/dashboard/company/match.tsx
+msgid "Updated within days"
+msgstr ""
+
 #: src/dialogs/auth/change-password.tsx
 msgid "Updating your password..."
 msgstr "Jelszó frissítése..."
@@ -4932,6 +4755,18 @@ msgstr ""
 msgid "Upload Document"
 msgstr "Upload Document"
 
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Upload your CV"
+msgstr ""
+
+#: src/routes/_home/-sections/hero.tsx
+msgid "Upload your CV and we turn it into a live page you own. Senior engineers check your skills through real work, so hiring teams can trust what they see and you may not need to interview again."
+msgstr ""
+
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "Upload your CV, pick what you want checked, and do a real piece of work with a senior engineer. That's the whole process."
+msgstr ""
+
 #: src/routes/dashboard/admin/users.tsx
 msgid "Uploaded documents"
 msgstr "Uploaded documents"
@@ -4948,6 +4783,10 @@ msgstr "Uploading..."
 msgid "URL"
 msgstr "URL"
 
+#: src/routes/dashboard/company/match.tsx
+msgid "USA status"
+msgstr ""
+
 #: src/routes/dashboard/admin/-components/verification-queue-shared.tsx
 msgid "User ID"
 msgstr "User ID"
@@ -4963,10 +4802,6 @@ msgstr "Felhasználónév"
 #: src/routes/dashboard/admin/users.tsx
 msgid "Users"
 msgstr "Users"
-
-#: src/utils/locale.ts
-msgid "Uzbek"
-msgstr "üzbég"
 
 #: src/components/input/rich-input.tsx
 msgid "Valid URLs must start with http:// or https://."
@@ -5057,27 +4892,15 @@ msgstr "Verified by {0}"
 msgid "Verified experience"
 msgstr "Ellenőrzött tapasztalat"
 
-#: src/routes/_home/-sections/features.tsx
-msgid "Verified skill badges"
-msgstr "Ellenőrzött képességjelvények"
-
 #: src/routes/_home/-sections/statistics.tsx
 msgid "Verified skills"
 msgstr "Ellenőrzött képességek"
-
-#: src/routes/_home/-sections/footer.tsx
-msgid "Verified skills, honest feedback, and passive discovery — a living profile built on evidence, not keywords."
-msgstr "Ellenőrzött készségek, őszinte visszajelzés és passzív felfedezés – egy élő profil, amely bizonyítékokra épül, nem kulcsszavakra."
 
 #: src/routes/auth/verify-2fa-backup.tsx
 #: src/routes/auth/verify-2fa.tsx
 #: src/routes/dashboard/verification/index.tsx
 msgid "Verify"
 msgstr "Ellenőrzés"
-
-#: src/routes/_home/-sections/hero.tsx
-msgid "Verify my skills"
-msgstr "Ellenőrizze a képességeimet"
 
 #: src/routes/auth/verify-2fa-backup.tsx
 msgid "Verify with a Backup Code"
@@ -5108,10 +4931,6 @@ msgstr "Jelszó ellenőrzése..."
 msgid "Vetted candidate"
 msgstr "Bevizsgált jelölt"
 
-#: src/utils/locale.ts
-msgid "Vietnamese"
-msgstr "vietnámi"
-
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "View"
 msgstr ""
@@ -5121,6 +4940,7 @@ msgid "View details"
 msgstr "View details"
 
 #: src/routes/$username/$slug.tsx
+#: src/routes/dashboard/company/-components/candidate-card.tsx
 #: src/routes/dashboard/verification/index.tsx
 msgid "View profile"
 msgstr ""
@@ -5163,6 +4983,10 @@ msgstr "Nem tudtuk ellenőrizni az e-mail-címedet"
 msgid "We sent a verification link to your email address."
 msgstr "Ellenőrző linket küldtünk az e-mail-címedre."
 
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "We turn it into your CV2.0 in seconds. It's a live page you own and can share anywhere."
+msgstr ""
+
 #: src/dialogs/resume/sections/award.tsx
 #: src/dialogs/resume/sections/certification.tsx
 #: src/dialogs/resume/sections/education.tsx
@@ -5186,13 +5010,25 @@ msgstr "Mire szeretnéd átnevezni ezt a szekciót?"
 msgid "When locked, the resume cannot be updated or deleted."
 msgstr "Ha az önéletrajz zárolva van, nem frissíthető és nem törölhető."
 
+#: src/routes/_home/-sections/features.tsx
+msgid "When your verified skills match a role, the company reaches out to you."
+msgstr ""
+
 #: src/routes/_home/-sections/faq.tsx
-msgid "Who can see my submissions and results?"
-msgstr "Ki láthatja a beadványaimat és az eredményeimet?"
+msgid "Who can see my work and results?"
+msgstr ""
+
+#: src/routes/_home/-sections/templates.tsx
+msgid "Who you are on one side, the verified evidence on the other."
+msgstr ""
 
 #: src/routes/_home/-sections/features.tsx
-msgid "Why candidates choose us"
-msgstr "Miért választanak minket a jelöltek?"
+msgid "Why join Skill Verdict"
+msgstr ""
+
+#: src/routes/dashboard/company/match.tsx
+msgid "Work authorization"
+msgstr ""
 
 #: src/routes/dashboard/-components/sidebar.tsx
 #: src/routes/dashboard/work-authorization/index.tsx
@@ -5213,8 +5049,16 @@ msgid "Yes"
 msgstr "Yes"
 
 #: src/routes/_home/-sections/faq.tsx
-msgid "Yes. Add or remove skills any time, and request re-verification as you level up. Your profile is designed to evolve with your career."
-msgstr "Igen. Bármikor hozzáadhat vagy távolíthat el készségeket, és kérjen újbóli igazolást, amikor szintre lép. A profilod úgy van kialakítva, hogy a karriereddel együtt fejlődjön."
+msgid "Yes. Add skills or ask for another review whenever you like. Your CV2.0 changes as your career does."
+msgstr ""
+
+#: src/routes/_home/-sections/faq.tsx
+msgid "Yes. Experienced engineers can apply to review candidates and get paid for each completed assessment."
+msgstr ""
+
+#: src/routes/_home/-sections/faq.tsx
+msgid "Yes. It's a live page you own. Share the link or QR code on job boards, LinkedIn, or in an email, and it always shows your latest verified skills."
+msgstr ""
 
 #: src/routes/dashboard/job-search/-components/job-utils.ts
 msgid "Yesterday"
@@ -5228,6 +5072,10 @@ msgstr "Be is jelentkezhetsz a felhasználóneveddel."
 msgid "You can now use account recovery and other features that require a verified email address."
 msgstr "Mostantól használhatod a fiók-helyreállítást és más olyan funkciókat, amelyek ellenőrzött e-mail-címet igényelnek."
 
+#: src/routes/_home/-sections/how-it-works.tsx
+msgid "You get a practical task, submit it, and talk it through with a senior reviewer."
+msgstr ""
+
 #: src/routes/dashboard/reviewer/queue.tsx
 msgid "You have no active cases."
 msgstr ""
@@ -5239,10 +5087,6 @@ msgstr "Nem mentett módosításai vannak, amelyek elvesznek."
 #: src/routes/auth/verify-email.tsx
 msgid "You must verify your email address before you can access Skill Verdict."
 msgstr "A Skill Verdict eléréséhez előbb ellenőrizned kell az e-mail-címedet."
-
-#: src/routes/_home/-sections/faq.tsx
-msgid "You pick the skills you want to endorse and a reviewer with relevant expertise. They assign a short, practical assessment, review your submission, and share actionable feedback. If you pass, the skill is added to your profile as a verified badge."
-msgstr "Ön kiválasztja a támogatni kívánt készségeket és egy megfelelő szakértelemmel rendelkező bírálót. Rövid, gyakorlatias értékelést készítenek, áttekintik a beadványt, és megosztják a hasznos visszajelzést. Ha megfelelsz, a készség igazolt jelvényként hozzáadódik a profilodhoz."
 
 #: src/routes/auth/forgot-password.tsx
 msgid "You've got mail!"
@@ -5260,9 +5104,17 @@ msgstr "A fiókod naprakész."
 msgid "Your API key has been copied to the clipboard."
 msgstr "Az API kulcsodat a vágólapra másoltuk."
 
+#: src/routes/_home/-sections/templates.tsx
+msgid "Your career in order, milestone by milestone. Works well when your experience shows clear progression."
+msgstr ""
+
 #: src/routes/builder/$resumeId/index.tsx
 msgid "Your changes are saved automatically."
 msgstr "A módosításaid automatikusan mentésre kerülnek."
+
+#: src/routes/_home/-sections/features.tsx
+msgid "Your CV2.0 also shows how you work: how you communicate, collaborate, and make decisions."
+msgstr ""
 
 #: src/routes/auth/verify-email.tsx
 msgid "Your email address is confirmed. You can continue using Skill Verdict."
@@ -5344,7 +5196,3 @@ msgstr "Nagyítás"
 #: src/routes/builder/$resumeId/-components/dock.tsx
 msgid "Zoom out"
 msgstr "Kicsinyítés"
-
-#: src/utils/locale.ts
-msgid "Zulu"
-msgstr "Zulu"

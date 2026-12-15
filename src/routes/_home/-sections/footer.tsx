@@ -34,8 +34,8 @@ const getProductLinks = (): FooterLinkItem[] => [
 
 const getCommunityLinks = (): FooterLinkItem[] => [
   { url: "mailto:hello@skillverdict.com", label: t`Contact us` },
-  { url: "/verifier", label: t`Become a verifier` },
-  { url: "/candidate", label: t`Get verified` },
+  { url: "/dashboard", label: t`Become a reviewer` },
+  { url: "/dashboard", label: t`Get verified` },
 ];
 
 const socialLinks: SocialLink[] = [
@@ -62,10 +62,7 @@ export function Footer() {
           <div className="space-y-2">
             <h2 className="text-lg font-bold tracking-tight">Skill Verdict</h2>
             <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
-              <Trans>
-                Verified skills, honest feedback, and passive discovery — a living profile built on evidence, not
-                keywords.
-              </Trans>
+              <Trans>A live CV2.0 with skills checked by senior engineers, so the right companies can find you.</Trans>
             </p>
           </div>
 
@@ -106,7 +103,7 @@ function FooterLinkGroup({ title, links }: FooterLinkGroupProps) {
 
       <ul className="space-y-3">
         {links.map((link) => (
-          <FooterLink key={link.url} url={link.url} label={link.label} />
+          <FooterLink key={link.label} url={link.url} label={link.label} />
         ))}
       </ul>
     </div>

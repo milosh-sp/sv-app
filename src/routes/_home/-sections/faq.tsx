@@ -11,24 +11,32 @@ type FAQItemData = {
 
 const getFaqItems = (): FAQItemData[] => [
   {
-    question: t`How does skill verification work?`,
-    answer: t`You pick the skills you want to endorse and a reviewer with relevant expertise. They assign a short, practical assessment, review your submission, and share actionable feedback. If you pass, the skill is added to your profile as a verified badge.`,
+    question: t`Can I use my CV2.0 anywhere?`,
+    answer: t`Yes. It's a live page you own. Share the link or QR code on job boards, LinkedIn, or in an email, and it always shows your latest verified skills.`,
   },
   {
-    question: t`How long does a verification take?`,
-    answer: t`Most verifications wrap up in 1–3 days depending on the skill and reviewer availability — no weeks of waiting around.`,
+    question: t`Do companies find me, or do I have to apply?`,
+    answer: t`Companies find you. When your verified skills match a role they're hiring for, they can contact you directly.`,
   },
   {
-    question: t`Is the review really unbiased?`,
-    answer: t`Reviewers evaluate your submission without seeing your name, employer, or background. If you're ever unhappy with an outcome, you can request a second opinion from a different reviewer.`,
+    question: t`How long does verification take?`,
+    answer: t`Most reviews take 1 to 3 days, depending on the skill and when a reviewer is free.`,
   },
   {
-    question: t`Who can see my submissions and results?`,
-    answer: t`Only your assigned reviewer sees the assignments you submit. On your public profile, you decide which verified skills to display — everything else stays private.`,
+    question: t`Is the review fair?`,
+    answer: t`Reviewers assess your work without seeing your name, employer, or background. If you think a result is wrong, contact us and we'll look into it.`,
   },
   {
-    question: t`Can I update my profile and re-verify skills later?`,
-    answer: t`Yes. Add or remove skills any time, and request re-verification as you level up. Your profile is designed to evolve with your career.`,
+    question: t`Who can see my work and results?`,
+    answer: t`Only your assigned reviewer sees what you submit. You choose which verified skills appear on your public CV2.0.`,
+  },
+  {
+    question: t`Can I add skills later?`,
+    answer: t`Yes. Add skills or ask for another review whenever you like. Your CV2.0 changes as your career does.`,
+  },
+  {
+    question: t`Can I become a reviewer?`,
+    answer: t`Yes. Experienced engineers can apply to review candidates and get paid for each completed assessment.`,
   },
 ];
 
@@ -48,7 +56,7 @@ export function FAQ() {
         transition={{ duration: 0.45 }}
         style={{ willChange: "transform, opacity" }}
       >
-        <Trans>Frequently Asked Questions</Trans>
+        <Trans>Questions candidates ask</Trans>
       </motion.h2>
 
       <motion.div
